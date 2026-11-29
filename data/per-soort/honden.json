@@ -1,6 +1,40 @@
 [
  {
   "category": "honden",
+  "id": 144011,
+  "type": "",
+  "name": "Jimmy",
+  "breed": "Border Collie",
+  "sex": "Reu",
+  "age": "5 jaar en 2 maand",
+  "summary": "Duo-adoptie: Jimmy en Iris Maak kennis met Iris (9 jaar) en haar zoon Jimmy (5 jaar), twee prachtige Border Collies die samen op zoek zijn...",
+  "shelter": "Dierenasiel Ieper vzw",
+  "location": "IEPER",
+  "lat": 50.842494,
+  "lon": 2.88475,
+  "badge": "",
+  "image": "https://media.animalshelter.be/304778/dierenasiel-ieper-vzw-jimmy-273038-main.jpg",
+  "url": "https://www.adopteereendier.be/honden/144011/jimmy"
+ },
+ {
+  "category": "honden",
+  "id": 144010,
+  "type": "",
+  "name": "Iris",
+  "breed": "Border Collie",
+  "sex": "Teef",
+  "age": "9 jaar en 2 maand",
+  "summary": "Duo-adoptie: Jimmy en Iris Maak kennis met Iris (9 jaar) en haar zoon Jimmy (5 jaar), twee prachtige Border Collies die samen op zoek zijn...",
+  "shelter": "Dierenasiel Ieper vzw",
+  "location": "IEPER",
+  "lat": 50.842494,
+  "lon": 2.88475,
+  "badge": "",
+  "image": "https://media.animalshelter.be/304768/dierenasiel-ieper-vzw-iris-273034-main.jpg",
+  "url": "https://www.adopteereendier.be/honden/144010/iris"
+ },
+ {
+  "category": "honden",
   "id": 143968,
   "type": "",
   "name": "Angel",
@@ -1057,7 +1091,7 @@
   "category": "honden",
   "id": 143553,
   "type": "",
-  "name": "MARCEL",
+  "name": "MARCEL IS EEN WEEK OP PROEF",
   "breed": "Labrador Retriever",
   "sex": "Reu",
   "age": "4 jaar en 8 maand",
@@ -1068,7 +1102,7 @@
   "lon": 4.216207,
   "badge": "",
   "image": "https://media.animalshelter.be/313616/dierenwereldkruis-vzw-marcel-276236-main.jpg",
-  "url": "https://www.adopteereendier.be/honden/143553/marcel"
+  "url": "https://www.adopteereendier.be/honden/143553/marcel-is-een-week-op-proef"
  },
  {
   "category": "honden",

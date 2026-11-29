@@ -1,5 +1,56 @@
 [
  {
+  "category": "honden",
+  "id": 144011,
+  "type": "",
+  "name": "Jimmy",
+  "breed": "Border Collie",
+  "sex": "Reu",
+  "age": "5 jaar en 2 maand",
+  "summary": "Duo-adoptie: Jimmy en Iris Maak kennis met Iris (9 jaar) en haar zoon Jimmy (5 jaar), twee prachtige Border Collies die samen op zoek zijn...",
+  "shelter": "Dierenasiel Ieper vzw",
+  "location": "IEPER",
+  "lat": 50.842494,
+  "lon": 2.88475,
+  "badge": "",
+  "image": "https://media.animalshelter.be/304778/dierenasiel-ieper-vzw-jimmy-273038-main.jpg",
+  "url": "https://www.adopteereendier.be/honden/144011/jimmy"
+ },
+ {
+  "category": "honden",
+  "id": 144010,
+  "type": "",
+  "name": "Iris",
+  "breed": "Border Collie",
+  "sex": "Teef",
+  "age": "9 jaar en 2 maand",
+  "summary": "Duo-adoptie: Jimmy en Iris Maak kennis met Iris (9 jaar) en haar zoon Jimmy (5 jaar), twee prachtige Border Collies die samen op zoek zijn...",
+  "shelter": "Dierenasiel Ieper vzw",
+  "location": "IEPER",
+  "lat": 50.842494,
+  "lon": 2.88475,
+  "badge": "",
+  "image": "https://media.animalshelter.be/304768/dierenasiel-ieper-vzw-iris-273034-main.jpg",
+  "url": "https://www.adopteereendier.be/honden/144010/iris"
+ },
+ {
+  "category": "katten",
+  "id": 144009,
+  "type": "",
+  "name": "Agathe",
+  "breed": "Europese Korthaar",
+  "sex": "Kattin",
+  "age": "1 jaar en 4 maand",
+  "summary": "Hallo, ik ben Agathe! Ik ben een mooie kattin van 1 jaar oud, met prachtige hemelblauwe ogen. Maar laat je niet alleen door mijn uiterlijk...",
+  "shelter": "Het Kattenkabinet",
+  "location": "GRIMBERGEN",
+  "lat": 50.944668,
+  "lon": 4.376545,
+  "badge": "",
+  "image": "https://media.animalshelter.be/315069/het-kattenkabinet-agathe-272152-main.png",
+  "url": "https://www.adopteereendier.be/katten/144009/agathe"
+ },
+ {
   "category": "katten",
   "id": 144006,
   "type": "",
@@ -5494,7 +5545,7 @@
   "category": "honden",
   "id": 143553,
   "type": "",
-  "name": "MARCEL",
+  "name": "MARCEL IS EEN WEEK OP PROEF",
   "breed": "Labrador Retriever",
   "sex": "Reu",
   "age": "4 jaar en 8 maand",
@@ -5505,7 +5556,7 @@
   "lon": 4.216207,
   "badge": "",
   "image": "https://media.animalshelter.be/313616/dierenwereldkruis-vzw-marcel-276236-main.jpg",
-  "url": "https://www.adopteereendier.be/honden/143553/marcel"
+  "url": "https://www.adopteereendier.be/honden/143553/marcel-is-een-week-op-proef"
  },
  {
   "category": "katten",
@@ -7034,7 +7085,7 @@
   "lat": 51.222408,
   "lon": 4.227333,
   "badge": "",
-  "image": "https://media.animalshelter.be/313653/het-wase-poezenhuisje-zuri-267211-main.jpg",
+  "image": "https://media.animalshelter.be/315077/het-wase-poezenhuisje-zuri-267211-main.jpg",
   "url": "https://www.adopteereendier.be/katten/143378/zuri"
  },
  {
@@ -9552,23 +9603,6 @@
   "badge": "",
   "image": "https://media.animalshelter.be/312063/dierenbescherming-mechelen-kk26y4-yxina-274110-main.jpg",
   "url": "https://www.adopteereendier.be/katten/143076/kk26y4-yxina"
- },
- {
-  "category": "katten",
-  "id": 143069,
-  "type": "",
-  "name": "Tristan",
-  "breed": "Huiskat Korthaar",
-  "sex": "Kater",
-  "age": "0 jaar en 3 maand",
-  "summary": "Miauw….. ik ben Tristan. Ik mag op zoek naar mijn gouden mandje. Wat is voor mij een gouden mandje is de vraag. Nou, het liefste...",
-  "shelter": "VZW Zwerfkat in Nood II",
-  "location": "TONGEREN-BORGLOON",
-  "lat": 50.783976,
-  "lon": 5.418895,
-  "badge": "",
-  "image": "https://media.animalshelter.be/312041/vzw-zwerfkat-in-nood-ii-tristan-267277-main.jpg",
-  "url": "https://www.adopteereendier.be/katten/143069/tristan"
  },
  {
   "category": "konijnen-en-knaagdieren",
@@ -12561,40 +12595,6 @@
   "badge": "",
   "image": "https://media.animalshelter.be/297681/nalas-friends-moka-268638-main.jpeg",
   "url": "https://www.adopteereendier.be/honden/142638/moka"
- },
- {
-  "category": "katten",
-  "id": 142633,
-  "type": "",
-  "name": "Awel",
-  "breed": "Huiskat Korthaar",
-  "sex": "Kater",
-  "age": "0 jaar en 3 maand",
-  "summary": "Awel houdt ervan om de wereld rustig te bekijken, liefst vanop het hoogste plekje van de krabpaal. Hij geniet zeker van aandacht, maar wel...",
-  "shelter": "Dendermonde Zwervertjes",
-  "location": "BAASRODE",
-  "lat": 51.039003,
-  "lon": 4.152815,
-  "badge": "Duo-adoptie",
-  "image": "https://media.animalshelter.be/311879/dendermonde-zwervertjes-awel-263699-main.jpg",
-  "url": "https://www.adopteereendier.be/katten/142633/awel"
- },
- {
-  "category": "katten",
-  "id": 142631,
-  "type": "",
-  "name": "Alpine",
-  "breed": "Huiskat Korthaar",
-  "sex": "Kattin",
-  "age": "0 jaar en 3 maand",
-  "summary": "Alpine isiets rustiger dan haar broertjes en zusje. Ze kan genieten van aandacht en speelt ook graag. Ze vertrekt samen met broer Awel. Wil jij...",
-  "shelter": "Dendermonde Zwervertjes",
-  "location": "BAASRODE",
-  "lat": 51.039003,
-  "lon": 4.152815,
-  "badge": "Duo-adoptie",
-  "image": "https://media.animalshelter.be/310866/dendermonde-zwervertjes-alpine-263697-main.jpg",
-  "url": "https://www.adopteereendier.be/katten/142631/alpine"
  },
  {
   "category": "katten",
@@ -26586,23 +26586,6 @@
   "badge": "",
   "image": "https://media.animalshelter.be/314358/vzw-dierenasiel-de-knuffelpootjes-cookie-258360-main.jpg",
   "url": "https://www.adopteereendier.be/katten/137109/cookie"
- },
- {
-  "category": "katten",
-  "id": 137108,
-  "type": "",
-  "name": "Oreo",
-  "breed": "Europese Korthaar",
-  "sex": "Kater",
-  "age": "0 jaar en 5 maand",
-  "summary": "🐾 Oreo zoekt een warm mandje! ❤️ Oreo is een lief katertje dat nog wat onzeker is, maar met wat geduld en vertrouwen laat hij...",
-  "shelter": "Vzw Dierenasiel De Knuffelpootjes",
-  "location": "REKKEM",
-  "lat": 50.774611,
-  "lon": 3.183813,
-  "badge": "",
-  "image": "https://media.animalshelter.be/292182/vzw-dierenasiel-de-knuffelpootjes-kortrijkstraat-wevelgem-kitten-2-wit-bandje-boe-258358-main.jpg",
-  "url": "https://www.adopteereendier.be/katten/137108/oreo"
  },
  {
   "category": "katten",
