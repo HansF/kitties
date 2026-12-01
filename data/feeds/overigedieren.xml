@@ -6,8 +6,17 @@
   <atom:link href="https://hansf.github.io/kitties/data/feeds/overigedieren.xml" rel="self" type="application/rss+xml"/>
   <description>Newest birds, reptiles &amp; other animals up for adoption on adopteereendier.be</description>
   <language>nl-BE</language>
-  <lastBuildDate>Sat, 28 Nov 2026 20:08:00 +0000</lastBuildDate>
+  <lastBuildDate>Tue, 01 Dec 2026 19:24:00 +0000</lastBuildDate>
   <ttl>60</ttl>
+  <item>
+   <title>Fret_Gent (fret · M)</title>
+   <link>https://www.adopteereendier.be/overigedieren/fret/144130/fret-gent</link>
+   <guid isPermaLink="false">adopteereendier-144130</guid>
+   <pubDate>Tue, 01 Dec 2026 19:24:00 +0000</pubDate>
+   <category>Birds, reptiles &amp; other animals</category>
+   <description>&lt;p&gt;&lt;img src="https://media.animalshelter.be/315439/vzw-dierenbescherming-meetjesland-fret-gent-276353-main.jpg" alt="Fret_Gent" style="max-width:100%"&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;fret · M&lt;/b&gt;&lt;/p&gt;&lt;p&gt;VZW Dierenbescherming Meetjesland, Evergem&lt;/p&gt;&lt;p&gt;Dit fretje werd binnengebracht als vondeling maar jammergenoeg niet opgehaald.  We zoeken voor deze actieve sociale een nieuwe thuis. Fretje is voorlopig nog niet echt sociaal of handtam.&lt;/p&gt;&lt;p&gt;We zoeken een baasje die weet hoe met dergelijke beestjes om te gaan om hem eventueel sociaal en tam te maken.&lt;/p&gt;&lt;p&gt;Interesse in adoptie, stuur ons een e-mail met vermelding van je ervaring met fretjes.&lt;/p&gt;</description>
+   <enclosure url="https://media.animalshelter.be/315439/vzw-dierenbescherming-meetjesland-fret-gent-276353-main.jpg" length="0" type="image/jpeg"/>
+  </item>
   <item>
    <title>Moniek (volierevogels · M · 0 jaar en 6 maand)</title>
    <link>https://www.adopteereendier.be/overigedieren/volierevogels/143985/moniek</link>
@@ -448,15 +457,6 @@
    <category>Birds, reptiles &amp; other animals</category>
    <description>&lt;p&gt;&lt;img src="https://media.animalshelter.be/173170/zorgboerderij-huppeldepup-ramy-46973-main.jpg" alt="Ramy" style="max-width:100%"&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;volierevogels · V&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Zorgboerderij Huppeldepup, Humbeek&lt;/p&gt;&lt;p&gt;grasparkiet, zit met tientalle soortgenoten in een grote volière&lt;/p&gt;</description>
    <enclosure url="https://media.animalshelter.be/173170/zorgboerderij-huppeldepup-ramy-46973-main.jpg" length="0" type="image/jpeg"/>
-  </item>
-  <item>
-   <title>Maxima (volierevogels · V)</title>
-   <link>https://www.adopteereendier.be/overigedieren/volierevogels/139569/maxima</link>
-   <guid isPermaLink="false">adopteereendier-139569</guid>
-   <pubDate>Fri, 20 Nov 2026 11:31:00 +0000</pubDate>
-   <category>Birds, reptiles &amp; other animals</category>
-   <description>&lt;p&gt;&lt;img src="https://www.animalshelter.be/storage/animalshelter/24535/huppeldepup-zorgboerderij-max-20210314-182400.jpg" alt="Maxima" style="max-width:100%"&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;volierevogels · V&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Zorgboerderij Huppeldepup, Humbeek&lt;/p&gt;&lt;p&gt;grasparkiet, zit met tientalle soortgenoten in een grote volière&lt;/p&gt;</description>
-   <enclosure url="https://www.animalshelter.be/storage/animalshelter/24535/huppeldepup-zorgboerderij-max-20210314-182400.jpg" length="0" type="image/jpeg"/>
   </item>
  </channel>
 </rss>
