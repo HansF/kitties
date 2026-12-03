@@ -6,8 +6,17 @@
   <atom:link href="https://hansf.github.io/kitties/data/feeds/overigedieren.xml" rel="self" type="application/rss+xml"/>
   <description>Newest birds, reptiles &amp; other animals up for adoption on adopteereendier.be</description>
   <language>nl-BE</language>
-  <lastBuildDate>Tue, 01 Dec 2026 19:24:00 +0000</lastBuildDate>
+  <lastBuildDate>Thu, 03 Dec 2026 18:14:00 +0000</lastBuildDate>
   <ttl>60</ttl>
+  <item>
+   <title>Axolotl (amfibieen · M)</title>
+   <link>https://www.adopteereendier.be/overigedieren/amfibieen/144245/axolotl</link>
+   <guid isPermaLink="false">adopteereendier-144245</guid>
+   <pubDate>Thu, 03 Dec 2026 18:14:00 +0000</pubDate>
+   <category>Birds, reptiles &amp; other animals</category>
+   <description>&lt;p&gt;&lt;img src="https://media.animalshelter.be/315814/natuurhulpcentrum-vzw-axolotl-278251-main.png" alt="Axolotl" style="max-width:100%"&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;amfibieen · M&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Natuurhulpcentrum vzw, Oudsbergen&lt;/p&gt;</description>
+   <enclosure url="https://media.animalshelter.be/315814/natuurhulpcentrum-vzw-axolotl-278251-main.png" length="0" type="image/jpeg"/>
+  </item>
   <item>
    <title>Fret_Gent (fret · M)</title>
    <link>https://www.adopteereendier.be/overigedieren/fret/144130/fret-gent</link>
@@ -448,15 +457,6 @@
    <category>Birds, reptiles &amp; other animals</category>
    <description>&lt;p&gt;&lt;img src="https://media.animalshelter.be/147619/zorgboerderij-huppeldepup-rica-172368-main.jpg" alt="Rica" style="max-width:100%"&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;volierevogels · V&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Zorgboerderij Huppeldepup, Humbeek&lt;/p&gt;&lt;p&gt;grasparkiet, zit met tientalle soortgenoten in een grote volière&lt;/p&gt;</description>
    <enclosure url="https://media.animalshelter.be/147619/zorgboerderij-huppeldepup-rica-172368-main.jpg" length="0" type="image/jpeg"/>
-  </item>
-  <item>
-   <title>Ramy (volierevogels · V)</title>
-   <link>https://www.adopteereendier.be/overigedieren/volierevogels/139570/ramy</link>
-   <guid isPermaLink="false">adopteereendier-139570</guid>
-   <pubDate>Fri, 20 Nov 2026 11:31:00 +0000</pubDate>
-   <category>Birds, reptiles &amp; other animals</category>
-   <description>&lt;p&gt;&lt;img src="https://media.animalshelter.be/173170/zorgboerderij-huppeldepup-ramy-46973-main.jpg" alt="Ramy" style="max-width:100%"&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;volierevogels · V&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Zorgboerderij Huppeldepup, Humbeek&lt;/p&gt;&lt;p&gt;grasparkiet, zit met tientalle soortgenoten in een grote volière&lt;/p&gt;</description>
-   <enclosure url="https://media.animalshelter.be/173170/zorgboerderij-huppeldepup-ramy-46973-main.jpg" length="0" type="image/jpeg"/>
   </item>
  </channel>
 </rss>

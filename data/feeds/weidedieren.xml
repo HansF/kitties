@@ -6,8 +6,26 @@
   <atom:link href="https://hansf.github.io/kitties/data/feeds/weidedieren.xml" rel="self" type="application/rss+xml"/>
   <description>Newest farm animals up for adoption on adopteereendier.be</description>
   <language>nl-BE</language>
-  <lastBuildDate>Wed, 02 Dec 2026 16:11:00 +0000</lastBuildDate>
+  <lastBuildDate>Thu, 03 Dec 2026 18:14:00 +0000</lastBuildDate>
   <ttl>60</ttl>
+  <item>
+   <title>Milou (geit · V · 4 jaar en 9 maand)</title>
+   <link>https://www.adopteereendier.be/weidedieren/geit/144274/milou</link>
+   <guid isPermaLink="false">adopteereendier-144274</guid>
+   <pubDate>Thu, 03 Dec 2026 18:14:00 +0000</pubDate>
+   <category>Farm animals</category>
+   <description>&lt;p&gt;&lt;img src="https://media.animalshelter.be/315382/de-ark-van-pollare-vzw-bram-bruno-bjorn-278058-main.jpg" alt="Milou" style="max-width:100%"&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;geit · V · 4 jaar en 9 maand&lt;/b&gt;&lt;/p&gt;&lt;p&gt;De Ark van Pollare vzw, Lennik&lt;/p&gt;</description>
+   <enclosure url="https://media.animalshelter.be/315382/de-ark-van-pollare-vzw-bram-bruno-bjorn-278058-main.jpg" length="0" type="image/jpeg"/>
+  </item>
+  <item>
+   <title>Lilly rechts op foto (geit · V · 3 jaar en 8 maand)</title>
+   <link>https://www.adopteereendier.be/weidedieren/geit/144273/lilly-rechts-op-foto</link>
+   <guid isPermaLink="false">adopteereendier-144273</guid>
+   <pubDate>Thu, 03 Dec 2026 18:14:00 +0000</pubDate>
+   <category>Farm animals</category>
+   <description>&lt;p&gt;&lt;img src="https://media.animalshelter.be/315381/de-ark-van-pollare-vzw-bram-bruno-bjorn-278057-main.jpg" alt="Lilly rechts op foto" style="max-width:100%"&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;geit · V · 3 jaar en 8 maand&lt;/b&gt;&lt;/p&gt;&lt;p&gt;De Ark van Pollare vzw, Lennik&lt;/p&gt;</description>
+   <enclosure url="https://media.animalshelter.be/315381/de-ark-van-pollare-vzw-bram-bruno-bjorn-278057-main.jpg" length="0" type="image/jpeg"/>
+  </item>
   <item>
    <title>Georges (ezel · M · 30 jaar en 11 maand)</title>
    <link>https://www.adopteereendier.be/weidedieren/ezel/144194/georges</link>
@@ -36,12 +54,12 @@
    <enclosure url="https://media.animalshelter.be/298323/de-ark-van-pollare-vzw-noha-269036-main.jpg" length="0" type="image/jpeg"/>
   </item>
   <item>
-   <title>Bram, Bruno, Bjorn (geit · M)</title>
-   <link>https://www.adopteereendier.be/weidedieren/geit/144111/bram-bruno-bjorn</link>
+   <title>Cinderella (geit · V · 9 jaar en 11 maand)</title>
+   <link>https://www.adopteereendier.be/weidedieren/geit/144111/cinderella</link>
    <guid isPermaLink="false">adopteereendier-144111</guid>
    <pubDate>Tue, 01 Dec 2026 02:12:00 +0000</pubDate>
    <category>Farm animals</category>
-   <description>&lt;p&gt;&lt;img src="https://media.animalshelter.be/315383/de-ark-van-pollare-vzw-bram-bruno-bjorn-278059-main.jpg" alt="Bram, Bruno, Bjorn" style="max-width:100%"&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;geit · M&lt;/b&gt;&lt;/p&gt;&lt;p&gt;De Ark van Pollare vzw, Lennik&lt;/p&gt;&lt;p&gt;Deze 3 zijn samen opzoek naar een nieuwe thuis.&lt;/p&gt;</description>
+   <description>&lt;p&gt;&lt;img src="https://media.animalshelter.be/315383/de-ark-van-pollare-vzw-bram-bruno-bjorn-278059-main.jpg" alt="Cinderella" style="max-width:100%"&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;geit · V · 9 jaar en 11 maand&lt;/b&gt;&lt;/p&gt;&lt;p&gt;De Ark van Pollare vzw, Lennik&lt;/p&gt;&lt;p&gt;Deze 3 zijn samen opzoek naar een nieuwe thuis.&lt;/p&gt;</description>
    <enclosure url="https://media.animalshelter.be/315383/de-ark-van-pollare-vzw-bram-bruno-bjorn-278059-main.jpg" length="0" type="image/jpeg"/>
   </item>
   <item>
@@ -378,15 +396,6 @@
    <enclosure url="https://media.animalshelter.be/305293/natuurhulpcentrum-vzw-barbarie-eenden-273300-main.jpg" length="0" type="image/jpeg"/>
   </item>
   <item>
-   <title>Blauwe pauw (pluimvee · M)</title>
-   <link>https://www.adopteereendier.be/weidedieren/pluimvee/139773/blauwe-pauw</link>
-   <guid isPermaLink="false">adopteereendier-139773</guid>
-   <pubDate>Fri, 20 Nov 2026 11:31:00 +0000</pubDate>
-   <category>Farm animals</category>
-   <description>&lt;p&gt;&lt;img src="https://media.animalshelter.be/258710/natuurhulpcentrum-vzw-blauwe-pauw-238963-main.jpg" alt="Blauwe pauw" style="max-width:100%"&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;pluimvee · M&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Natuurhulpcentrum vzw, Oudsbergen&lt;/p&gt;</description>
-   <enclosure url="https://media.animalshelter.be/258710/natuurhulpcentrum-vzw-blauwe-pauw-238963-main.jpg" length="0" type="image/jpeg"/>
-  </item>
-  <item>
    <title>Kuikens Wetteren 20/08 (pluimvee · M · 0 jaar en 3 maand)</title>
    <link>https://www.adopteereendier.be/weidedieren/pluimvee/139671/kuikens-wetteren-2008</link>
    <guid isPermaLink="false">adopteereendier-139671</guid>
@@ -448,15 +457,6 @@
    <category>Farm animals</category>
    <description>&lt;p&gt;&lt;img src="https://media.animalshelter.be/300987/zorgboerderij-huppeldepup-hennen-groep-14-269947-main.webp" alt="Hennen groep 14" style="max-width:100%"&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;pluimvee · V&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Zorgboerderij Huppeldepup, Humbeek&lt;/p&gt;&lt;p&gt;Deze foto is indicatief.&lt;/p&gt;&lt;p&gt;Er zijn heel veel kippen van verschillende rassen beschikbaar voor adoptie.&lt;/p&gt;</description>
    <enclosure url="https://media.animalshelter.be/300987/zorgboerderij-huppeldepup-hennen-groep-14-269947-main.webp" length="0" type="image/jpeg"/>
-  </item>
-  <item>
-   <title>Hennen groep 1 (pluimvee · V)</title>
-   <link>https://www.adopteereendier.be/weidedieren/pluimvee/139662/hennen-groep-1</link>
-   <guid isPermaLink="false">adopteereendier-139662</guid>
-   <pubDate>Fri, 20 Nov 2026 11:31:00 +0000</pubDate>
-   <category>Farm animals</category>
-   <description>&lt;p&gt;&lt;img src="https://media.animalshelter.be/300986/zorgboerderij-huppeldepup-hennen-groep-1-269816-main.jpeg" alt="Hennen groep 1" style="max-width:100%"&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;pluimvee · V&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Zorgboerderij Huppeldepup, Humbeek&lt;/p&gt;&lt;p&gt;Deze foto is indicatief.&lt;/p&gt;&lt;p&gt;Er zijn heel veel kippen van verschillende rassen beschikbaar voor adoptie.&lt;/p&gt;</description>
-   <enclosure url="https://media.animalshelter.be/300986/zorgboerderij-huppeldepup-hennen-groep-1-269816-main.jpeg" length="0" type="image/jpeg"/>
   </item>
  </channel>
 </rss>
