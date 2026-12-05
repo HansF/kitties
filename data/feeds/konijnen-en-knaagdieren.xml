@@ -6,8 +6,17 @@
   <atom:link href="https://hansf.github.io/kitties/data/feeds/konijnen-en-knaagdieren.xml" rel="self" type="application/rss+xml"/>
   <description>Newest rabbits &amp; rodents up for adoption on adopteereendier.be</description>
   <language>nl-BE</language>
-  <lastBuildDate>Sat, 05 Dec 2026 01:52:00 +0000</lastBuildDate>
+  <lastBuildDate>Sat, 05 Dec 2026 19:18:00 +0000</lastBuildDate>
   <ttl>60</ttl>
+  <item>
+   <title>Esmee (cavia · V · 0 jaar en 0 maand)</title>
+   <link>https://www.adopteereendier.be/konijnen-en-knaagdieren/cavia/144390/esmee</link>
+   <guid isPermaLink="false">adopteereendier-144390</guid>
+   <pubDate>Sat, 05 Dec 2026 19:18:00 +0000</pubDate>
+   <category>Rabbits &amp; rodents</category>
+   <description>&lt;p&gt;&lt;img src="https://media.animalshelter.be/312608/cavy-opvang-vzw-esmee-275789-main.jpg" alt="Esmee" style="max-width:100%"&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;cavia · V · 0 jaar en 0 maand&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Cavy Opvang VZW, Willebroek&lt;/p&gt;&lt;p&gt;Beschikbaar vanaf januari&lt;/p&gt;</description>
+   <enclosure url="https://media.animalshelter.be/312608/cavy-opvang-vzw-esmee-275789-main.jpg" length="0" type="image/jpeg"/>
+  </item>
   <item>
    <title>Snuffles (cavia · M · 4 jaar en 6 maand)</title>
    <link>https://www.adopteereendier.be/konijnen-en-knaagdieren/cavia/144370/snuffles</link>
@@ -448,15 +457,6 @@
    <category>Rabbits &amp; rodents</category>
    <description>&lt;p&gt;&lt;img src="https://media.animalshelter.be/312116/vzw-duts-quickley-276344-main.jpg" alt="Quickley" style="max-width:100%"&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;cavia · M · 2 jaar en 7 maand&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Vzw Duts, Balen&lt;/p&gt;&lt;p&gt;Locatie: Balen&lt;/p&gt;&lt;p&gt;www.vzwduts.be&lt;/p&gt;&lt;p&gt;info@vzwduts.be&lt;/p&gt;</description>
    <enclosure url="https://media.animalshelter.be/312116/vzw-duts-quickley-276344-main.jpg" length="0" type="image/jpeg"/>
-  </item>
-  <item>
-   <title>Sisco (cavia · M · 1 jaar en 1 maand)</title>
-   <link>https://www.adopteereendier.be/konijnen-en-knaagdieren/cavia/143091/sisco</link>
-   <guid isPermaLink="false">adopteereendier-143091</guid>
-   <pubDate>Fri, 20 Nov 2026 11:31:00 +0000</pubDate>
-   <category>Rabbits &amp; rodents</category>
-   <description>&lt;p&gt;&lt;img src="https://media.animalshelter.be/312118/vzw-duts-sisco-253553-main.jpg" alt="Sisco" style="max-width:100%"&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;cavia · M · 1 jaar en 1 maand&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Vzw Duts, Balen&lt;/p&gt;&lt;p&gt;Locatie: Balen&lt;/p&gt;&lt;p&gt;www.vzwduts.be&lt;/p&gt;&lt;p&gt;info@vzwduts.be&lt;/p&gt;</description>
-   <enclosure url="https://media.animalshelter.be/312118/vzw-duts-sisco-253553-main.jpg" length="0" type="image/jpeg"/>
   </item>
  </channel>
 </rss>

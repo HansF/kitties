@@ -1,6 +1,23 @@
 [
  {
   "category": "konijnen-en-knaagdieren",
+  "id": 144390,
+  "type": "cavia",
+  "name": "Esmee",
+  "breed": "-",
+  "sex": "V",
+  "age": "0 jaar en 0 maand",
+  "summary": "Beschikbaar vanaf januari",
+  "shelter": "Cavy Opvang VZW",
+  "location": "WILLEBROEK",
+  "lat": 51.057039,
+  "lon": 4.364587,
+  "badge": "",
+  "image": "https://media.animalshelter.be/312608/cavy-opvang-vzw-esmee-275789-main.jpg",
+  "url": "https://www.adopteereendier.be/konijnen-en-knaagdieren/cavia/144390/esmee"
+ },
+ {
+  "category": "konijnen-en-knaagdieren",
   "id": 144370,
   "type": "cavia",
   "name": "Snuffles",
@@ -1616,23 +1633,6 @@
  },
  {
   "category": "konijnen-en-knaagdieren",
-  "id": 142941,
-  "type": "konijn",
-  "name": "Billie",
-  "breed": "-",
-  "sex": "M",
-  "age": "",
-  "summary": "Billie​​ Soort: dwergkonijn Geslacht: rammelaar, nog niet gecastreerd Leeftijd: ongekend ​ Billie kwam in onze opvang terecht als vondeling. We zijn op zoek naar een...",
-  "shelter": "Dierenasiel Ninove vzw",
-  "location": "DENDERWINDEKE",
-  "lat": 50.793558,
-  "lon": 4.020949,
-  "badge": "",
-  "image": "https://media.animalshelter.be/311641/dierenasiel-ninove-vzw-billie-274092-main.png",
-  "url": "https://www.adopteereendier.be/konijnen-en-knaagdieren/konijn/142941/billie"
- },
- {
-  "category": "konijnen-en-knaagdieren",
   "id": 142926,
   "type": "konijn",
   "name": "Satsuma",
@@ -2990,23 +2990,6 @@
   "badge": "",
   "image": "https://media.animalshelter.be/295853/animal-rescue-service-vzw-cavia-houthalen-3-267569-main.jpg",
   "url": "https://www.adopteereendier.be/konijnen-en-knaagdieren/cavia/141844/cavia-houthalen-3"
- },
- {
-  "category": "konijnen-en-knaagdieren",
-  "id": 141819,
-  "type": "konijn",
-  "name": "Mischa",
-  "breed": "-",
-  "sex": "V",
-  "age": "0 jaar en 11 maand",
-  "summary": "",
-  "shelter": "VZW Opvang Knaagje",
-  "location": "OUD-TURNHOUT",
-  "lat": 51.350614,
-  "lon": 4.982702,
-  "badge": "",
-  "image": "https://media.animalshelter.be/300038/vzw-opvang-knaagje-mischa-268718-main.jpg",
-  "url": "https://www.adopteereendier.be/konijnen-en-knaagdieren/konijn/141819/mischa"
  },
  {
   "category": "konijnen-en-knaagdieren",
