@@ -6,8 +6,17 @@
   <atom:link href="https://hansf.github.io/kitties/data/feeds/konijnen-en-knaagdieren.xml" rel="self" type="application/rss+xml"/>
   <description>Newest rabbits &amp; rodents up for adoption on adopteereendier.be</description>
   <language>nl-BE</language>
-  <lastBuildDate>Fri, 04 Dec 2026 09:44:00 +0000</lastBuildDate>
+  <lastBuildDate>Sat, 05 Dec 2026 01:52:00 +0000</lastBuildDate>
   <ttl>60</ttl>
+  <item>
+   <title>Snuffles (cavia · M · 4 jaar en 6 maand)</title>
+   <link>https://www.adopteereendier.be/konijnen-en-knaagdieren/cavia/144370/snuffles</link>
+   <guid isPermaLink="false">adopteereendier-144370</guid>
+   <pubDate>Sat, 05 Dec 2026 01:52:00 +0000</pubDate>
+   <category>Rabbits &amp; rodents</category>
+   <description>&lt;p&gt;&lt;img src="https://media.animalshelter.be/316346/cavy-opvang-vzw-snuffles-278552-main.jpg" alt="Snuffles" style="max-width:100%"&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;cavia · M · 4 jaar en 6 maand&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Cavy Opvang VZW, Willebroek&lt;/p&gt;&lt;p&gt;Snuffles is alleen gevallen door overlijden van zijn beste maatje.&lt;/p&gt;&lt;p&gt;Hij zoekt nu een nieuwe thuis met vriendje.&lt;/p&gt;</description>
+   <enclosure url="https://media.animalshelter.be/316346/cavy-opvang-vzw-snuffles-278552-main.jpg" length="0" type="image/jpeg"/>
+  </item>
   <item>
    <title>Romy (konijn · V · 2 jaar en 0 maand)</title>
    <link>https://www.adopteereendier.be/konijnen-en-knaagdieren/konijn/144325/romy</link>
@@ -108,15 +117,6 @@
    <enclosure url="https://media.animalshelter.be/303764/vzw-duts-otis-266287-main.jpeg" length="0" type="image/jpeg"/>
   </item>
   <item>
-   <title>Alvin (cavia · M · 2 jaar en 6 maand)</title>
-   <link>https://www.adopteereendier.be/konijnen-en-knaagdieren/cavia/144164/alvin</link>
-   <guid isPermaLink="false">adopteereendier-144164</guid>
-   <pubDate>Tue, 01 Dec 2026 19:24:00 +0000</pubDate>
-   <category>Rabbits &amp; rodents</category>
-   <description>&lt;p&gt;&lt;img src="https://media.animalshelter.be/315366/cavy-opvang-vzw-alvin-277738-main.jpg" alt="Alvin" style="max-width:100%"&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;cavia · M · 2 jaar en 6 maand&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Cavy Opvang VZW, Willebroek&lt;/p&gt;</description>
-   <enclosure url="https://media.animalshelter.be/315366/cavy-opvang-vzw-alvin-277738-main.jpg" length="0" type="image/jpeg"/>
-  </item>
-  <item>
    <title>Fleur (cavia · V · 0 jaar en 3 maand)</title>
    <link>https://www.adopteereendier.be/konijnen-en-knaagdieren/cavia/144160/fleur</link>
    <guid isPermaLink="false">adopteereendier-144160</guid>
@@ -196,15 +196,6 @@
    <category>Rabbits &amp; rodents</category>
    <description>&lt;p&gt;&lt;img src="https://media.animalshelter.be/303763/vzw-duts-dopey-260058-main.jpeg" alt="Dopey" style="max-width:100%"&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;konijn · M · 0 jaar en 5 maand&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Vzw Duts, Balen&lt;/p&gt;&lt;p&gt;​📍 Locatie: Hamme (ovl)&lt;/p&gt;&lt;p&gt;💻 www.vzwduts.be&lt;/p&gt;&lt;p&gt;✉️ info@vzwduts.be&lt;/p&gt;</description>
    <enclosure url="https://media.animalshelter.be/303763/vzw-duts-dopey-260058-main.jpeg" length="0" type="image/jpeg"/>
-  </item>
-  <item>
-   <title>Benito (cavia · M · 3 jaar en 2 maand)</title>
-   <link>https://www.adopteereendier.be/konijnen-en-knaagdieren/cavia/144041/benito</link>
-   <guid isPermaLink="false">adopteereendier-144041</guid>
-   <pubDate>Sun, 29 Nov 2026 19:18:00 +0000</pubDate>
-   <category>Rabbits &amp; rodents</category>
-   <description>&lt;p&gt;&lt;img src="https://media.animalshelter.be/315147/cavy-opvang-vzw-benito-277940-main.jpg" alt="Benito" style="max-width:100%"&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;cavia · M · 3 jaar en 2 maand&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Cavy Opvang VZW, Willebroek&lt;/p&gt;</description>
-   <enclosure url="https://media.animalshelter.be/315147/cavy-opvang-vzw-benito-277940-main.jpg" length="0" type="image/jpeg"/>
   </item>
   <item>
    <title>Konijn_Gent_2 (konijn · V)</title>
@@ -333,15 +324,6 @@
    <enclosure url="https://media.animalshelter.be/314569/natuurhulpcentrum-vzw-cavia-277678-main.jpg" length="0" type="image/jpeg"/>
   </item>
   <item>
-   <title>Giseppe (cavia · V · 3 jaar en 6 maand)</title>
-   <link>https://www.adopteereendier.be/konijnen-en-knaagdieren/cavia/143719/giseppe</link>
-   <guid isPermaLink="false">adopteereendier-143719</guid>
-   <pubDate>Tue, 24 Nov 2026 21:16:00 +0000</pubDate>
-   <category>Rabbits &amp; rodents</category>
-   <description>&lt;p&gt;&lt;img src="https://media.animalshelter.be/314173/cavy-opvang-vzw-giseppe-277536-main.jpg" alt="Giseppe" style="max-width:100%"&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;cavia · V · 3 jaar en 6 maand&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Cavy Opvang VZW, Willebroek&lt;/p&gt;</description>
-   <enclosure url="https://media.animalshelter.be/314173/cavy-opvang-vzw-giseppe-277536-main.jpg" length="0" type="image/jpeg"/>
-  </item>
-  <item>
    <title>Capucine (konijn · V · 2 jaar en 7 maand)</title>
    <link>https://www.adopteereendier.be/konijnen-en-knaagdieren/konijn/143659/capucine</link>
    <guid isPermaLink="false">adopteereendier-143659</guid>
@@ -432,31 +414,49 @@
    <enclosure url="https://media.animalshelter.be/312714/vzw-opvang-knaagje-froemel-276780-main.jpg" length="0" type="image/jpeg"/>
   </item>
   <item>
-   <title>Leo (cavia · M · 0 jaar en 8 maand)</title>
+   <title>Leo (cavia · M · 2 jaar en 1 maand)</title>
    <link>https://www.adopteereendier.be/konijnen-en-knaagdieren/cavia/143230/leo</link>
    <guid isPermaLink="false">adopteereendier-143230</guid>
    <pubDate>Fri, 20 Nov 2026 11:31:00 +0000</pubDate>
    <category>Rabbits &amp; rodents</category>
-   <description>&lt;p&gt;&lt;img src="https://media.animalshelter.be/312611/cavy-opvang-vzw-lewis-276620-main.jpg" alt="Leo" style="max-width:100%"&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;cavia · M · 0 jaar en 8 maand&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Cavy Opvang VZW, Willebroek&lt;/p&gt;&lt;p&gt;Levi zoekt een nieuwe thuis met zijn broer en papa (Lewis en Leo).&lt;/p&gt;</description>
+   <description>&lt;p&gt;&lt;img src="https://media.animalshelter.be/312611/cavy-opvang-vzw-lewis-276620-main.jpg" alt="Leo" style="max-width:100%"&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;cavia · M · 2 jaar en 1 maand&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Cavy Opvang VZW, Willebroek&lt;/p&gt;&lt;p&gt;Levi zoekt een nieuwe thuis met zijn broer en papa (Lewis en Leo).&lt;/p&gt;</description>
    <enclosure url="https://media.animalshelter.be/312611/cavy-opvang-vzw-lewis-276620-main.jpg" length="0" type="image/jpeg"/>
   </item>
   <item>
-   <title>Lewis (cavia · M · 0 jaar en 8 maand)</title>
+   <title>Lewis (cavia · M · 0 jaar en 9 maand)</title>
    <link>https://www.adopteereendier.be/konijnen-en-knaagdieren/cavia/143229/lewis</link>
    <guid isPermaLink="false">adopteereendier-143229</guid>
    <pubDate>Fri, 20 Nov 2026 11:31:00 +0000</pubDate>
    <category>Rabbits &amp; rodents</category>
-   <description>&lt;p&gt;&lt;img src="https://media.animalshelter.be/312610/cavy-opvang-vzw-lewis-276619-main.jpg" alt="Lewis" style="max-width:100%"&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;cavia · M · 0 jaar en 8 maand&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Cavy Opvang VZW, Willebroek&lt;/p&gt;&lt;p&gt;Levi zoekt een nieuwe thuis met zijn broer en papa (Lewis en Leo).&lt;/p&gt;</description>
+   <description>&lt;p&gt;&lt;img src="https://media.animalshelter.be/312610/cavy-opvang-vzw-lewis-276619-main.jpg" alt="Lewis" style="max-width:100%"&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;cavia · M · 0 jaar en 9 maand&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Cavy Opvang VZW, Willebroek&lt;/p&gt;&lt;p&gt;Levi zoekt een nieuwe thuis met zijn broer en papa (Lewis en Leo).&lt;/p&gt;</description>
    <enclosure url="https://media.animalshelter.be/312610/cavy-opvang-vzw-lewis-276619-main.jpg" length="0" type="image/jpeg"/>
   </item>
   <item>
-   <title>Levi (cavia · M · 0 jaar en 8 maand)</title>
+   <title>Levi (cavia · M · 0 jaar en 9 maand)</title>
    <link>https://www.adopteereendier.be/konijnen-en-knaagdieren/cavia/143228/levi</link>
    <guid isPermaLink="false">adopteereendier-143228</guid>
    <pubDate>Fri, 20 Nov 2026 11:31:00 +0000</pubDate>
    <category>Rabbits &amp; rodents</category>
-   <description>&lt;p&gt;&lt;img src="https://media.animalshelter.be/312609/cavy-opvang-vzw-levi-276618-main.jpg" alt="Levi" style="max-width:100%"&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;cavia · M · 0 jaar en 8 maand&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Cavy Opvang VZW, Willebroek&lt;/p&gt;&lt;p&gt;Levi zoekt een nieuwe thuis met zijn broer en papa (Lewis en Leo).&lt;/p&gt;</description>
+   <description>&lt;p&gt;&lt;img src="https://media.animalshelter.be/312609/cavy-opvang-vzw-levi-276618-main.jpg" alt="Levi" style="max-width:100%"&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;cavia · M · 0 jaar en 9 maand&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Cavy Opvang VZW, Willebroek&lt;/p&gt;&lt;p&gt;Levi zoekt een nieuwe thuis met zijn broer en papa (Lewis en Leo).&lt;/p&gt;</description>
    <enclosure url="https://media.animalshelter.be/312609/cavy-opvang-vzw-levi-276618-main.jpg" length="0" type="image/jpeg"/>
+  </item>
+  <item>
+   <title>Quickley (cavia · M · 2 jaar en 7 maand)</title>
+   <link>https://www.adopteereendier.be/konijnen-en-knaagdieren/cavia/143092/quickley</link>
+   <guid isPermaLink="false">adopteereendier-143092</guid>
+   <pubDate>Fri, 20 Nov 2026 11:31:00 +0000</pubDate>
+   <category>Rabbits &amp; rodents</category>
+   <description>&lt;p&gt;&lt;img src="https://media.animalshelter.be/312116/vzw-duts-quickley-276344-main.jpg" alt="Quickley" style="max-width:100%"&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;cavia · M · 2 jaar en 7 maand&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Vzw Duts, Balen&lt;/p&gt;&lt;p&gt;Locatie: Balen&lt;/p&gt;&lt;p&gt;www.vzwduts.be&lt;/p&gt;&lt;p&gt;info@vzwduts.be&lt;/p&gt;</description>
+   <enclosure url="https://media.animalshelter.be/312116/vzw-duts-quickley-276344-main.jpg" length="0" type="image/jpeg"/>
+  </item>
+  <item>
+   <title>Sisco (cavia · M · 1 jaar en 1 maand)</title>
+   <link>https://www.adopteereendier.be/konijnen-en-knaagdieren/cavia/143091/sisco</link>
+   <guid isPermaLink="false">adopteereendier-143091</guid>
+   <pubDate>Fri, 20 Nov 2026 11:31:00 +0000</pubDate>
+   <category>Rabbits &amp; rodents</category>
+   <description>&lt;p&gt;&lt;img src="https://media.animalshelter.be/312118/vzw-duts-sisco-253553-main.jpg" alt="Sisco" style="max-width:100%"&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;cavia · M · 1 jaar en 1 maand&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Vzw Duts, Balen&lt;/p&gt;&lt;p&gt;Locatie: Balen&lt;/p&gt;&lt;p&gt;www.vzwduts.be&lt;/p&gt;&lt;p&gt;info@vzwduts.be&lt;/p&gt;</description>
+   <enclosure url="https://media.animalshelter.be/312118/vzw-duts-sisco-253553-main.jpg" length="0" type="image/jpeg"/>
   </item>
  </channel>
 </rss>
