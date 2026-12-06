@@ -1,6 +1,40 @@
 [
  {
   "category": "weidedieren",
+  "id": 144423,
+  "type": "pluimvee",
+  "name": "Gans 2 V",
+  "breed": "-",
+  "sex": "V",
+  "age": "14 jaar en 11 maand",
+  "summary": "",
+  "shelter": "De Ark van Pollare vzw",
+  "location": "LENNIK",
+  "lat": 50.817867,
+  "lon": 4.137281,
+  "badge": "Duo-adoptie",
+  "image": "https://media.animalshelter.be/316541/de-ark-van-pollare-vzw-gans-2-v-278677-main.jpg",
+  "url": "https://www.adopteereendier.be/weidedieren/pluimvee/144423/gans-2-v"
+ },
+ {
+  "category": "weidedieren",
+  "id": 144422,
+  "type": "pluimvee",
+  "name": "Gans 1",
+  "breed": "-",
+  "sex": "M",
+  "age": "2 jaar en 11 maand",
+  "summary": "",
+  "shelter": "De Ark van Pollare vzw",
+  "location": "LENNIK",
+  "lat": 50.817867,
+  "lon": 4.137281,
+  "badge": "Duo-adoptie",
+  "image": "https://media.animalshelter.be/316516/de-ark-van-pollare-vzw-gans-1-278673-main.jpg",
+  "url": "https://www.adopteereendier.be/weidedieren/pluimvee/144422/gans-1"
+ },
+ {
+  "category": "weidedieren",
   "id": 144274,
   "type": "geit",
   "name": "Milou",
@@ -1763,7 +1797,7 @@
   "location": "ZUTENDAAL",
   "lat": 50.958812,
   "lon": 5.568255,
-  "badge": "Duo-adoptie",
+  "badge": "",
   "image": "https://media.animalshelter.be/296437/stal-t-venhof-vzw-zyta-259706-main.jpeg",
   "url": "https://www.adopteereendier.be/weidedieren/paard/138236/zyta"
  },
@@ -1780,7 +1814,7 @@
   "location": "ZUTENDAAL",
   "lat": 50.958812,
   "lon": 5.568255,
-  "badge": "Duo-adoptie",
+  "badge": "",
   "image": "https://media.animalshelter.be/296435/stal-t-venhof-vzw-quitte-ou-double-259708-main.jpeg",
   "url": "https://www.adopteereendier.be/weidedieren/paard/138235/quitte-ou-double"
  },
@@ -1851,23 +1885,6 @@
   "badge": "",
   "image": "https://media.animalshelter.be/294988/veeweyde-vzw-poffertje-255207-main.webp",
   "url": "https://www.adopteereendier.be/weidedieren/varken/137844/poffertje"
- },
- {
-  "category": "weidedieren",
-  "id": 137839,
-  "type": "paard",
-  "name": "Taka",
-  "breed": "-",
-  "sex": "V",
-  "age": "2 jaar en 11 maand",
-  "summary": "",
-  "shelter": "Stal 't Venhof VZW",
-  "location": "ZUTENDAAL",
-  "lat": 50.958812,
-  "lon": 5.568255,
-  "badge": "",
-  "image": "https://media.animalshelter.be/294940/stal-t-venhof-vzw-tada-257346-main.jpeg",
-  "url": "https://www.adopteereendier.be/weidedieren/paard/137839/taka"
  },
  {
   "category": "weidedieren",
@@ -3738,23 +3755,6 @@
   "badge": "",
   "image": "https://media.animalshelter.be/309800/de-zorghoeve-vzw-haan-7-237225-main.jpg",
   "url": "https://www.adopteereendier.be/weidedieren/pluimvee/125872/haan-7"
- },
- {
-  "category": "weidedieren",
-  "id": 125871,
-  "type": "pluimvee",
-  "name": "Haan 5",
-  "breed": "-",
-  "sex": "M",
-  "age": "",
-  "summary": "voor meer info of kennismakingen 0474012642.",
-  "shelter": "De Zorghoeve vzw",
-  "location": "KORTENAKEN",
-  "lat": 50.89471,
-  "lon": 5.040647,
-  "badge": "",
-  "image": "https://media.animalshelter.be/309798/de-zorghoeve-vzw-haan-5-237224-main.jpg",
-  "url": "https://www.adopteereendier.be/weidedieren/pluimvee/125871/haan-5"
  },
  {
   "category": "weidedieren",
