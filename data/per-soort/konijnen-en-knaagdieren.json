@@ -1,6 +1,23 @@
 [
  {
   "category": "konijnen-en-knaagdieren",
+  "id": 144578,
+  "type": "konijn",
+  "name": "Lotti",
+  "breed": "-",
+  "sex": "V",
+  "age": "4 jaar en 0 maand",
+  "summary": "Lotti werd gevonden in een bos, we weten dus helaas niets over haar verleden. Wat ons wel opvalt bij dit konijntje is dat ze zeer...",
+  "shelter": "Het Blauwe Kruis Brugge",
+  "location": "BRUGGE",
+  "lat": 51.254461,
+  "lon": 3.201011,
+  "badge": "",
+  "image": "https://media.animalshelter.be/312788/het-blauwe-kruis-brugge-lotti-275879-main.jpg",
+  "url": "https://www.adopteereendier.be/konijnen-en-knaagdieren/konijn/144578/lotti"
+ },
+ {
+  "category": "konijnen-en-knaagdieren",
   "id": 144479,
   "type": "muis",
   "name": "Witte muis 2",
