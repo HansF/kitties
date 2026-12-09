@@ -6,17 +6,8 @@
   <atom:link href="https://hansf.github.io/kitties/data/feeds/overigedieren.xml" rel="self" type="application/rss+xml"/>
   <description>Newest birds, reptiles &amp; other animals up for adoption on adopteereendier.be</description>
   <language>nl-BE</language>
-  <lastBuildDate>Tue, 08 Dec 2026 20:33:00 +0000</lastBuildDate>
+  <lastBuildDate>Mon, 07 Dec 2026 00:19:00 +0000</lastBuildDate>
   <ttl>60</ttl>
-  <item>
-   <title>Agapornis Fischeri (volierevogels · M)</title>
-   <link>https://www.adopteereendier.be/overigedieren/volierevogels/144561/agapornis-fischeri</link>
-   <guid isPermaLink="false">adopteereendier-144561</guid>
-   <pubDate>Tue, 08 Dec 2026 20:33:00 +0000</pubDate>
-   <category>Birds, reptiles &amp; other animals</category>
-   <description>&lt;p&gt;&lt;img src="https://media.animalshelter.be/316867/vzw-nallys-papegaaien-opvang-agapornis-fischeri-278799-main.jpg" alt="Agapornis Fischeri" style="max-width:100%"&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;volierevogels · M&lt;/b&gt;&lt;/p&gt;&lt;p&gt;VZW Nally&amp;#x27;s Papegaaien Opvang, Oedelem&lt;/p&gt;&lt;p&gt;Kleine lieverd zoekt een forever home.&lt;/p&gt;</description>
-   <enclosure url="https://media.animalshelter.be/316867/vzw-nallys-papegaaien-opvang-agapornis-fischeri-278799-main.jpg" length="0" type="image/jpeg"/>
-  </item>
   <item>
    <title>Meerdere soorten en kleuren du... (volierevogels · M · 0 jaar en 6 maand)</title>
    <link>https://www.adopteereendier.be/overigedieren/volierevogels/144480/meerdere-soorten-en-kleuren-duiven-ter-adoptie</link>
@@ -457,6 +448,15 @@
    <category>Birds, reptiles &amp; other animals</category>
    <description>&lt;p&gt;&lt;img src="https://media.animalshelter.be/147623/zorgboerderij-huppeldepup-mango-172410-main.jpg" alt="Mango" style="max-width:100%"&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;volierevogels · V&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Zorgboerderij Huppeldepup, Humbeek&lt;/p&gt;&lt;p&gt;grasparkiet, zit met tientalle soortgenoten in een grote volière&lt;/p&gt;</description>
    <enclosure url="https://media.animalshelter.be/147623/zorgboerderij-huppeldepup-mango-172410-main.jpg" length="0" type="image/jpeg"/>
+  </item>
+  <item>
+   <title>Nena (volierevogels · V)</title>
+   <link>https://www.adopteereendier.be/overigedieren/volierevogels/139574/nena</link>
+   <guid isPermaLink="false">adopteereendier-139574</guid>
+   <pubDate>Fri, 20 Nov 2026 11:31:00 +0000</pubDate>
+   <category>Birds, reptiles &amp; other animals</category>
+   <description>&lt;p&gt;&lt;img src="https://media.animalshelter.be/173167/zorgboerderij-huppeldepup-nena-172407-main.jpg" alt="Nena" style="max-width:100%"&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;volierevogels · V&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Zorgboerderij Huppeldepup, Humbeek&lt;/p&gt;</description>
+   <enclosure url="https://media.animalshelter.be/173167/zorgboerderij-huppeldepup-nena-172407-main.jpg" length="0" type="image/jpeg"/>
   </item>
  </channel>
 </rss>
