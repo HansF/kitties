@@ -119,6 +119,12 @@
   "geo_precision": "municipality",
   "matched": "Pelt"
  },
+ " | 3980 | TESSENDERLO-HAM": {
+  "lat": 51.072441,
+  "lon": 5.104949,
+  "geo_precision": "municipality",
+  "matched": "Tessenderlo-Ham"
+ },
  " | 8000 | BRUGGE": {
   "lat": 51.248822,
   "lon": 3.214412,
