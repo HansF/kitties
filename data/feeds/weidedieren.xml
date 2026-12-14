@@ -6,8 +6,17 @@
   <atom:link href="https://hansf.github.io/kitties/data/feeds/weidedieren.xml" rel="self" type="application/rss+xml"/>
   <description>Newest farm animals up for adoption on adopteereendier.be</description>
   <language>nl-BE</language>
-  <lastBuildDate>Wed, 09 Dec 2026 21:06:00 +0000</lastBuildDate>
+  <lastBuildDate>Mon, 14 Dec 2026 07:59:00 +0000</lastBuildDate>
   <ttl>60</ttl>
+  <item>
+   <title>Lieve Haan (pluimvee · M)</title>
+   <link>https://www.adopteereendier.be/weidedieren/pluimvee/144899/lieve-haan</link>
+   <guid isPermaLink="false">adopteereendier-144899</guid>
+   <pubDate>Mon, 14 Dec 2026 07:59:00 +0000</pubDate>
+   <category>Farm animals</category>
+   <description>&lt;p&gt;&lt;img src="https://media.animalshelter.be/317919/vzw-opvangcentrum-voor-vogels-en-wilde-dieren-beernem-lieve-haan-279205-main.jpg" alt="Lieve Haan" style="max-width:100%"&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;pluimvee · M&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Vzw Opvangcentrum voor Vogels en Wilde Dieren Beernem, Beernem&lt;/p&gt;&lt;p&gt;Een zeer lieve, mensgerichte haan op zoek naar een nieuwe thuis waar hij met enkele hennetjes zich mag vertoeven&lt;/p&gt;</description>
+   <enclosure url="https://media.animalshelter.be/317919/vzw-opvangcentrum-voor-vogels-en-wilde-dieren-beernem-lieve-haan-279205-main.jpg" length="0" type="image/jpeg"/>
+  </item>
   <item>
    <title>Flup (pluimvee · M · 4 jaar en 5 maand)</title>
    <link>https://www.adopteereendier.be/weidedieren/pluimvee/144657/flup</link>
@@ -448,15 +457,6 @@
    <category>Farm animals</category>
    <description>&lt;p&gt;&lt;img src="https://media.animalshelter.be/300966/zorgboerderij-huppeldepup-hanen-groep-3-270027-main.jpg" alt="Hanen groep 3" style="max-width:100%"&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;pluimvee · M&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Zorgboerderij Huppeldepup, Humbeek&lt;/p&gt;&lt;p&gt;Deze foto is indicatief.&lt;/p&gt;&lt;p&gt;Er zijn heel veel kippen van verschillende rassen beschikbaar voor adoptie.&lt;/p&gt;</description>
    <enclosure url="https://media.animalshelter.be/300966/zorgboerderij-huppeldepup-hanen-groep-3-270027-main.jpg" length="0" type="image/jpeg"/>
-  </item>
-  <item>
-   <title>Hennen groep 19 (pluimvee · V)</title>
-   <link>https://www.adopteereendier.be/weidedieren/pluimvee/139665/hennen-groep-19</link>
-   <guid isPermaLink="false">adopteereendier-139665</guid>
-   <pubDate>Fri, 20 Nov 2026 11:31:00 +0000</pubDate>
-   <category>Farm animals</category>
-   <description>&lt;p&gt;&lt;img src="https://media.animalshelter.be/300989/zorgboerderij-huppeldepup-hennen-groep-19-269997-main.webp" alt="Hennen groep 19" style="max-width:100%"&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;pluimvee · V&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Zorgboerderij Huppeldepup, Humbeek&lt;/p&gt;&lt;p&gt;Deze foto is indicatief.&lt;/p&gt;&lt;p&gt;Er zijn heel veel kippen van verschillende rassen beschikbaar voor adoptie.&lt;/p&gt;</description>
-   <enclosure url="https://media.animalshelter.be/300989/zorgboerderij-huppeldepup-hennen-groep-19-269997-main.webp" length="0" type="image/jpeg"/>
   </item>
  </channel>
 </rss>
