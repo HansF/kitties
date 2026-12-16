@@ -6,8 +6,26 @@
   <atom:link href="https://hansf.github.io/kitties/data/feeds/overigedieren.xml" rel="self" type="application/rss+xml"/>
   <description>Newest birds, reptiles &amp; other animals up for adoption on adopteereendier.be</description>
   <language>nl-BE</language>
-  <lastBuildDate>Tue, 15 Dec 2026 05:14:00 +0000</lastBuildDate>
+  <lastBuildDate>Wed, 16 Dec 2026 12:32:00 +0000</lastBuildDate>
   <ttl>60</ttl>
+  <item>
+   <title>Valkparkiet wildkleur (volierevogels · M · 7 jaar en 7 maand)</title>
+   <link>https://www.adopteereendier.be/overigedieren/volierevogels/145021/valkparkiet-wildkleur</link>
+   <guid isPermaLink="false">adopteereendier-145021</guid>
+   <pubDate>Wed, 16 Dec 2026 12:32:00 +0000</pubDate>
+   <category>Birds, reptiles &amp; other animals</category>
+   <description>&lt;p&gt;&lt;img src="https://media.animalshelter.be/315238/animal-rescue-service-vzw-valkparkiet-wildkleur-277963-main.jpg" alt="Valkparkiet wildkleur" style="max-width:100%"&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;volierevogels · M · 7 jaar en 7 maand&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Animal Rescue Service vzw, Sint-Truiden&lt;/p&gt;</description>
+   <enclosure url="https://media.animalshelter.be/315238/animal-rescue-service-vzw-valkparkiet-wildkleur-277963-main.jpg" length="0" type="image/jpeg"/>
+  </item>
+  <item>
+   <title>Baardagaam (reptielen · M · 7 jaar en 11 maand)</title>
+   <link>https://www.adopteereendier.be/overigedieren/reptielen/145020/baardagaam</link>
+   <guid isPermaLink="false">adopteereendier-145020</guid>
+   <pubDate>Wed, 16 Dec 2026 12:32:00 +0000</pubDate>
+   <category>Birds, reptiles &amp; other animals</category>
+   <description>&lt;p&gt;&lt;img src="https://media.animalshelter.be/315236/animal-rescue-service-vzw-baardagaam-277931-main.jpg" alt="Baardagaam" style="max-width:100%"&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;reptielen · M · 7 jaar en 11 maand&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Animal Rescue Service vzw, Sint-Truiden&lt;/p&gt;</description>
+   <enclosure url="https://media.animalshelter.be/315236/animal-rescue-service-vzw-baardagaam-277931-main.jpg" length="0" type="image/jpeg"/>
+  </item>
   <item>
    <title>Blauwgele ara (volierevogels · M)</title>
    <link>https://www.adopteereendier.be/overigedieren/volierevogels/144927/blauwgele-ara</link>
@@ -439,24 +457,6 @@
    <category>Birds, reptiles &amp; other animals</category>
    <description>&lt;p&gt;&lt;img src="https://media.animalshelter.be/302650/socio-vzw-deurne-grasparkiet-272062-main.jpg" alt="Grasparkiet" style="max-width:100%"&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;volierevogels · M · 2 jaar en 9 maand&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Socio Vzw Deurne, Deurne&lt;/p&gt;</description>
    <enclosure url="https://media.animalshelter.be/302650/socio-vzw-deurne-grasparkiet-272062-main.jpg" length="0" type="image/jpeg"/>
-  </item>
-  <item>
-   <title>Grijze roodstaart Kieza (volierevogels · M · 27 jaar en 2 maand)</title>
-   <link>https://www.adopteereendier.be/overigedieren/volierevogels/139706/grijze-roodstaart-kieza</link>
-   <guid isPermaLink="false">adopteereendier-139706</guid>
-   <pubDate>Fri, 20 Nov 2026 11:31:00 +0000</pubDate>
-   <category>Birds, reptiles &amp; other animals</category>
-   <description>&lt;p&gt;&lt;img src="https://media.animalshelter.be/301132/vzw-nallys-papegaaien-opvang-grijze-roodstaart-kieza-270784-main.jpg" alt="Grijze roodstaart Kieza" style="max-width:100%"&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;volierevogels · M · 27 jaar en 2 maand&lt;/b&gt;&lt;/p&gt;&lt;p&gt;VZW Nally&amp;#x27;s Papegaaien Opvang, Oedelem&lt;/p&gt;&lt;p&gt;Afstand ivm overlijden eigenaar. Leefde samen met een Pyrrhura. Babbelaar.&lt;/p&gt;</description>
-   <enclosure url="https://media.animalshelter.be/301132/vzw-nallys-papegaaien-opvang-grijze-roodstaart-kieza-270784-main.jpg" length="0" type="image/jpeg"/>
-  </item>
-  <item>
-   <title>Geelnek amazone (volierevogels · M)</title>
-   <link>https://www.adopteereendier.be/overigedieren/volierevogels/139702/geelnek-amazone</link>
-   <guid isPermaLink="false">adopteereendier-139702</guid>
-   <pubDate>Fri, 20 Nov 2026 11:31:00 +0000</pubDate>
-   <category>Birds, reptiles &amp; other animals</category>
-   <description>&lt;p&gt;&lt;img src="https://media.animalshelter.be/301131/vzw-nallys-papegaaien-opvang-geelnek-amazone-270135-main.jpg" alt="Geelnek amazone" style="max-width:100%"&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;volierevogels · M&lt;/b&gt;&lt;/p&gt;&lt;p&gt;VZW Nally&amp;#x27;s Papegaaien Opvang, Oedelem&lt;/p&gt;&lt;p&gt;Deze knapperd is een enorme babbelaar. Stapt nog niet direct op.&lt;/p&gt;</description>
-   <enclosure url="https://media.animalshelter.be/301131/vzw-nallys-papegaaien-opvang-geelnek-amazone-270135-main.jpg" length="0" type="image/jpeg"/>
   </item>
  </channel>
 </rss>
