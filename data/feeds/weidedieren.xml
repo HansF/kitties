@@ -6,8 +6,26 @@
   <atom:link href="https://hansf.github.io/kitties/data/feeds/weidedieren.xml" rel="self" type="application/rss+xml"/>
   <description>Newest farm animals up for adoption on adopteereendier.be</description>
   <language>nl-BE</language>
-  <lastBuildDate>Mon, 14 Dec 2026 07:59:00 +0000</lastBuildDate>
+  <lastBuildDate>Wed, 16 Dec 2026 01:16:00 +0000</lastBuildDate>
   <ttl>60</ttl>
+  <item>
+   <title>Bibic (paard · M · 19 jaar en 10 maand)</title>
+   <link>https://www.adopteereendier.be/weidedieren/paard/144972/bibic</link>
+   <guid isPermaLink="false">adopteereendier-144972</guid>
+   <pubDate>Wed, 16 Dec 2026 01:16:00 +0000</pubDate>
+   <category>Farm animals</category>
+   <description>&lt;p&gt;&lt;img src="https://media.animalshelter.be/318188/hippo-agri-bv-bibic-279321-main.jpg" alt="Bibic" style="max-width:100%"&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;paard · M · 19 jaar en 10 maand&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Hippo Agri BV, Brugge&lt;/p&gt;&lt;p&gt;Zwarte Hongaarse Noniusruin op pensioen&lt;/p&gt;&lt;p&gt;Verzorgpaard door artrose&lt;/p&gt;</description>
+   <enclosure url="https://media.animalshelter.be/318188/hippo-agri-bv-bibic-279321-main.jpg" length="0" type="image/jpeg"/>
+  </item>
+  <item>
+   <title>Arno (paard · M · 21 jaar en 7 maand)</title>
+   <link>https://www.adopteereendier.be/weidedieren/paard/144971/arno</link>
+   <guid isPermaLink="false">adopteereendier-144971</guid>
+   <pubDate>Wed, 16 Dec 2026 01:16:00 +0000</pubDate>
+   <category>Farm animals</category>
+   <description>&lt;p&gt;&lt;img src="https://media.animalshelter.be/318186/hippo-agri-bv-arno-279319-main.png" alt="Arno" style="max-width:100%"&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;paard · M · 21 jaar en 7 maand&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Hippo Agri BV, Brugge&lt;/p&gt;&lt;p&gt;Op rust gezet rijpaard zwarte KWPN ruin&lt;/p&gt;&lt;p&gt;Niet meer te rijden - verzorgpaard&lt;/p&gt;</description>
+   <enclosure url="https://media.animalshelter.be/318186/hippo-agri-bv-arno-279319-main.png" length="0" type="image/jpeg"/>
+  </item>
   <item>
    <title>Lieve Haan (pluimvee · M)</title>
    <link>https://www.adopteereendier.be/weidedieren/pluimvee/144899/lieve-haan</link>
@@ -54,12 +72,12 @@
    <enclosure url="https://media.animalshelter.be/316516/de-ark-van-pollare-vzw-gans-1-278673-main.jpg" length="0" type="image/jpeg"/>
   </item>
   <item>
-   <title>Milou (geit · V · 4 jaar en 9 maand)</title>
+   <title>Milou (geit · V · 4 jaar en 10 maand)</title>
    <link>https://www.adopteereendier.be/weidedieren/geit/144274/milou</link>
    <guid isPermaLink="false">adopteereendier-144274</guid>
    <pubDate>Thu, 03 Dec 2026 18:14:00 +0000</pubDate>
    <category>Farm animals</category>
-   <description>&lt;p&gt;&lt;img src="https://media.animalshelter.be/315382/de-ark-van-pollare-vzw-bram-bruno-bjorn-278058-main.jpg" alt="Milou" style="max-width:100%"&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;geit · V · 4 jaar en 9 maand&lt;/b&gt;&lt;/p&gt;&lt;p&gt;De Ark van Pollare vzw, Lennik&lt;/p&gt;</description>
+   <description>&lt;p&gt;&lt;img src="https://media.animalshelter.be/315382/de-ark-van-pollare-vzw-bram-bruno-bjorn-278058-main.jpg" alt="Milou" style="max-width:100%"&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;geit · V · 4 jaar en 10 maand&lt;/b&gt;&lt;/p&gt;&lt;p&gt;De Ark van Pollare vzw, Lennik&lt;/p&gt;</description>
    <enclosure url="https://media.animalshelter.be/315382/de-ark-van-pollare-vzw-bram-bruno-bjorn-278058-main.jpg" length="0" type="image/jpeg"/>
   </item>
   <item>
@@ -439,24 +457,6 @@
    <category>Farm animals</category>
    <description>&lt;p&gt;&lt;img src="https://media.animalshelter.be/300996/zorgboerderij-huppeldepup-kuikens-wetteren-2008-269287-main.webp" alt="Kuikens Wetteren 20/08" style="max-width:100%"&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;pluimvee · M · 0 jaar en 3 maand&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Zorgboerderij Huppeldepup, Humbeek&lt;/p&gt;&lt;p&gt;Deze foto is indicatief.&lt;/p&gt;&lt;p&gt;Er zijn heel veel kippen van verschillende rassen beschikbaar voor adoptie.&lt;/p&gt;</description>
    <enclosure url="https://media.animalshelter.be/300996/zorgboerderij-huppeldepup-kuikens-wetteren-2008-269287-main.webp" length="0" type="image/jpeg"/>
-  </item>
-  <item>
-   <title>Kuikens Wetteren 20/08 (pluimvee · M · 0 jaar en 3 maand)</title>
-   <link>https://www.adopteereendier.be/weidedieren/pluimvee/139669/kuikens-wetteren-2008</link>
-   <guid isPermaLink="false">adopteereendier-139669</guid>
-   <pubDate>Fri, 20 Nov 2026 11:31:00 +0000</pubDate>
-   <category>Farm animals</category>
-   <description>&lt;p&gt;&lt;img src="https://media.animalshelter.be/300994/zorgboerderij-huppeldepup-kuikens-wetteren-2008-269286-main.webp" alt="Kuikens Wetteren 20/08" style="max-width:100%"&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;pluimvee · M · 0 jaar en 3 maand&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Zorgboerderij Huppeldepup, Humbeek&lt;/p&gt;&lt;p&gt;Deze foto is indicatief.&lt;/p&gt;&lt;p&gt;Er zijn heel veel kippen van verschillende rassen beschikbaar voor adoptie.&lt;/p&gt;</description>
-   <enclosure url="https://media.animalshelter.be/300994/zorgboerderij-huppeldepup-kuikens-wetteren-2008-269286-main.webp" length="0" type="image/jpeg"/>
-  </item>
-  <item>
-   <title>Hanen groep 3 (pluimvee · M)</title>
-   <link>https://www.adopteereendier.be/weidedieren/pluimvee/139666/hanen-groep-3</link>
-   <guid isPermaLink="false">adopteereendier-139666</guid>
-   <pubDate>Fri, 20 Nov 2026 11:31:00 +0000</pubDate>
-   <category>Farm animals</category>
-   <description>&lt;p&gt;&lt;img src="https://media.animalshelter.be/300966/zorgboerderij-huppeldepup-hanen-groep-3-270027-main.jpg" alt="Hanen groep 3" style="max-width:100%"&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;pluimvee · M&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Zorgboerderij Huppeldepup, Humbeek&lt;/p&gt;&lt;p&gt;Deze foto is indicatief.&lt;/p&gt;&lt;p&gt;Er zijn heel veel kippen van verschillende rassen beschikbaar voor adoptie.&lt;/p&gt;</description>
-   <enclosure url="https://media.animalshelter.be/300966/zorgboerderij-huppeldepup-hanen-groep-3-270027-main.jpg" length="0" type="image/jpeg"/>
   </item>
  </channel>
 </rss>
