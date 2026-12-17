@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-16T21:47Z",
+ "updated_at": "2026-12-17T02:30Z",
  "source": "https://www.adopteereendier.be",
  "counts": {
   "total": 2389,
@@ -11,8 +11,8 @@
   "shelters": 169
  },
  "last_change": {
-  "added": 30,
-  "removed": 38
+  "added": 0,
+  "removed": 0
  },
  "files": {
   "animals": "https://hansf.github.io/kitties/data/animals.json",
