@@ -6,8 +6,17 @@
   <atom:link href="https://hansf.github.io/kitties/data/feeds/konijnen-en-knaagdieren.xml" rel="self" type="application/rss+xml"/>
   <description>Newest rabbits &amp; rodents up for adoption on adopteereendier.be</description>
   <language>nl-BE</language>
-  <lastBuildDate>Fri, 18 Dec 2026 00:47:00 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 18 Dec 2026 13:57:00 +0000</lastBuildDate>
   <ttl>60</ttl>
+  <item>
+   <title>Confetti (konijn · M · 3 jaar en 1 maand)</title>
+   <link>https://www.adopteereendier.be/konijnen-en-knaagdieren/konijn/145124/confetti</link>
+   <guid isPermaLink="false">adopteereendier-145124</guid>
+   <pubDate>Fri, 18 Dec 2026 13:57:00 +0000</pubDate>
+   <category>Rabbits &amp; rodents</category>
+   <description>&lt;p&gt;&lt;img src="https://media.animalshelter.be/317047/het-blauwe-kruis-brugge-confetti-276530-main.jpg" alt="Confetti" style="max-width:100%"&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;konijn · M · 3 jaar en 1 maand&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Het Blauwe Kruis Brugge, Brugge&lt;/p&gt;&lt;p&gt;Confetti kwam binnen als vondeling, waardoor we niet veel weten over zijn verleden. Dit lieve konijntje is zeer nieuwsgierig en zachtaardig. We zoeken voor hem een leuke thuis waar hij samen met een vriendinnetje oud kan worden!&lt;/p&gt;&lt;p&gt;👉 Een konijn is een sociaal dier dat soortgenoten nodig heeft om mee te spelen en knuffelen, aan menselijk contact heeft een konijn niet voldoende. Onze konijnen worden dan ook enkel bij een soortgenoot geplaatst, niet alleen. Een ideale combinatie is een rammelaar met een voedster. Onze rammelaars worden standaard gecastreerd en voedsters gesteriliseerd om ongewenste nestjes te vermijden.&lt;/p&gt;&lt;p&gt;Denk eraan dat de levensverwachting van een konijn tussen de 6 en 14 jaar ligt, dus je verbindt je voor een lange termijn.&lt;/p&gt;&lt;p&gt;Verder is een konijn geen dier dat je permanent opsluit in een hok, de minimale ruimte voor een koppel dwergkonijnen is 4 m². Bij voorkeur beschikken ze over een veilige buitenren waar ze vrij kunnen rondhuppelen.&lt;/p&gt;&lt;p&gt;Tenslotte is een konijn geen geschikt speelgoed of cadeautje voor je kinderen.&lt;/p&gt;&lt;p&gt;📧 Interesse in een konijntje? Stuur een mailtje naar asiel.krinkel4@blauwekruis-brugge.be met een korte toelichting over hoe je het konijntje zal huisvesten en verzorgen, aangevuld met enkele foto&amp;#x27;s van het verblijf. Vermeld ook of je al konijnen in huis hebt en bezorg ons je telefoonnummer, zodat we je kunnen contacteren om een afspraak in te plannen.&lt;/p&gt;</description>
+   <enclosure url="https://media.animalshelter.be/317047/het-blauwe-kruis-brugge-confetti-276530-main.jpg" length="0" type="image/jpeg"/>
+  </item>
   <item>
    <title>Atta (konijn · V · 1 jaar en 1 maand)</title>
    <link>https://www.adopteereendier.be/konijnen-en-knaagdieren/konijn/145116/atta</link>
@@ -448,15 +457,6 @@
    <category>Rabbits &amp; rodents</category>
    <description>&lt;p&gt;&lt;img src="https://media.animalshelter.be/316553/vzw-opvang-knaagje-kalvin-278625-main.jpg" alt="Kalvin" style="max-width:100%"&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;cavia · M · 0 jaar en 6 maand&lt;/b&gt;&lt;/p&gt;&lt;p&gt;VZW Opvang Knaagje, Oud-Turnhout&lt;/p&gt;</description>
    <enclosure url="https://media.animalshelter.be/316553/vzw-opvang-knaagje-kalvin-278625-main.jpg" length="0" type="image/jpeg"/>
-  </item>
-  <item>
-   <title>Kaizer (cavia · M · 0 jaar en 7 maand)</title>
-   <link>https://www.adopteereendier.be/konijnen-en-knaagdieren/cavia/144442/kaizer</link>
-   <guid isPermaLink="false">adopteereendier-144442</guid>
-   <pubDate>Sun, 06 Dec 2026 17:57:00 +0000</pubDate>
-   <category>Rabbits &amp; rodents</category>
-   <description>&lt;p&gt;&lt;img src="https://media.animalshelter.be/316558/vzw-opvang-knaagje-kaizer-278624-main.jpg" alt="Kaizer" style="max-width:100%"&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;cavia · M · 0 jaar en 7 maand&lt;/b&gt;&lt;/p&gt;&lt;p&gt;VZW Opvang Knaagje, Oud-Turnhout&lt;/p&gt;</description>
-   <enclosure url="https://media.animalshelter.be/316558/vzw-opvang-knaagje-kaizer-278624-main.jpg" length="0" type="image/jpeg"/>
   </item>
  </channel>
 </rss>

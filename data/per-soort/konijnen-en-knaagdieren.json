@@ -1,6 +1,23 @@
 [
  {
   "category": "konijnen-en-knaagdieren",
+  "id": 145124,
+  "type": "konijn",
+  "name": "Confetti",
+  "breed": "-",
+  "sex": "M",
+  "age": "3 jaar en 1 maand",
+  "summary": "Confetti kwam binnen als vondeling, waardoor we niet veel weten over zijn verleden. Dit lieve konijntje is zeer nieuwsgierig en zachtaardig. We zoeken voor hem...",
+  "shelter": "Het Blauwe Kruis Brugge",
+  "location": "BRUGGE",
+  "lat": 51.254461,
+  "lon": 3.201011,
+  "badge": "",
+  "image": "https://media.animalshelter.be/317047/het-blauwe-kruis-brugge-confetti-276530-main.jpg",
+  "url": "https://www.adopteereendier.be/konijnen-en-knaagdieren/konijn/145124/confetti"
+ },
+ {
+  "category": "konijnen-en-knaagdieren",
   "id": 145116,
   "type": "konijn",
   "name": "Atta",
