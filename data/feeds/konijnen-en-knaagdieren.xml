@@ -6,8 +6,17 @@
   <atom:link href="https://hansf.github.io/kitties/data/feeds/konijnen-en-knaagdieren.xml" rel="self" type="application/rss+xml"/>
   <description>Newest rabbits &amp; rodents up for adoption on adopteereendier.be</description>
   <language>nl-BE</language>
-  <lastBuildDate>Thu, 17 Dec 2026 21:18:00 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 18 Dec 2026 00:47:00 +0000</lastBuildDate>
   <ttl>60</ttl>
+  <item>
+   <title>Atta (konijn · V · 1 jaar en 1 maand)</title>
+   <link>https://www.adopteereendier.be/konijnen-en-knaagdieren/konijn/145116/atta</link>
+   <guid isPermaLink="false">adopteereendier-145116</guid>
+   <pubDate>Fri, 18 Dec 2026 00:47:00 +0000</pubDate>
+   <category>Rabbits &amp; rodents</category>
+   <description>&lt;p&gt;&lt;img src="https://media.animalshelter.be/316112/vzw-duts-atta-275693-main.jpg" alt="Atta" style="max-width:100%"&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;konijn · V · 1 jaar en 1 maand&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Vzw Duts, Balen&lt;/p&gt;&lt;p&gt;​📍 Locatie: Hamme (ovl)&lt;/p&gt;&lt;p&gt;💻 www.vzwduts.be&lt;/p&gt;&lt;p&gt;✉️ info@vzwduts.be&lt;/p&gt;</description>
+   <enclosure url="https://media.animalshelter.be/316112/vzw-duts-atta-275693-main.jpg" length="0" type="image/jpeg"/>
+  </item>
   <item>
    <title>Diva (rat · V · 0 jaar en 6 maand)</title>
    <link>https://www.adopteereendier.be/konijnen-en-knaagdieren/rat/145096/diva</link>
@@ -448,15 +457,6 @@
    <category>Rabbits &amp; rodents</category>
    <description>&lt;p&gt;&lt;img src="https://media.animalshelter.be/316558/vzw-opvang-knaagje-kaizer-278624-main.jpg" alt="Kaizer" style="max-width:100%"&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;cavia · M · 0 jaar en 7 maand&lt;/b&gt;&lt;/p&gt;&lt;p&gt;VZW Opvang Knaagje, Oud-Turnhout&lt;/p&gt;</description>
    <enclosure url="https://media.animalshelter.be/316558/vzw-opvang-knaagje-kaizer-278624-main.jpg" length="0" type="image/jpeg"/>
-  </item>
-  <item>
-   <title>Kaviaar (cavia · M · 0 jaar en 8 maand)</title>
-   <link>https://www.adopteereendier.be/konijnen-en-knaagdieren/cavia/144441/kaviaar</link>
-   <guid isPermaLink="false">adopteereendier-144441</guid>
-   <pubDate>Sun, 06 Dec 2026 17:57:00 +0000</pubDate>
-   <category>Rabbits &amp; rodents</category>
-   <description>&lt;p&gt;&lt;img src="https://media.animalshelter.be/316552/vzw-opvang-knaagje-kaviaar-278623-main.jpg" alt="Kaviaar" style="max-width:100%"&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;cavia · M · 0 jaar en 8 maand&lt;/b&gt;&lt;/p&gt;&lt;p&gt;VZW Opvang Knaagje, Oud-Turnhout&lt;/p&gt;</description>
-   <enclosure url="https://media.animalshelter.be/316552/vzw-opvang-knaagje-kaviaar-278623-main.jpg" length="0" type="image/jpeg"/>
   </item>
  </channel>
 </rss>
