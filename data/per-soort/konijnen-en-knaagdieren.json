@@ -4761,23 +4761,6 @@
  },
  {
   "category": "konijnen-en-knaagdieren",
-  "id": 139350,
-  "type": "cavia",
-  "name": "Fraya",
-  "breed": "-",
-  "sex": "V",
-  "age": "2 jaar en 3 maand",
-  "summary": "",
-  "shelter": "VZW Opvang Knaagje",
-  "location": "OUD-TURNHOUT",
-  "lat": 51.350614,
-  "lon": 4.982702,
-  "badge": "",
-  "image": "https://media.animalshelter.be/306410/vzw-opvang-knaagje-fraya-268913-main.jpg",
-  "url": "https://www.adopteereendier.be/konijnen-en-knaagdieren/cavia/139350/fraya"
- },
- {
-  "category": "konijnen-en-knaagdieren",
   "id": 139348,
   "type": "cavia",
   "name": "Hella",
