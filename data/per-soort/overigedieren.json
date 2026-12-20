@@ -324,23 +324,6 @@
  },
  {
   "category": "overigedieren",
-  "id": 144472,
-  "type": "volierevogels",
-  "name": "Valkparkiet 3 (Geel met rode k...",
-  "breed": "-",
-  "sex": "M",
-  "age": "",
-  "summary": "Valkparkiet 3 Geel met rode kaakjes",
-  "shelter": "Vzw Opvangcentrum voor Vogels en Wilde Dieren Beernem",
-  "location": "BEERNEM",
-  "lat": 51.115895,
-  "lon": 3.294732,
-  "badge": "",
-  "image": "https://media.animalshelter.be/316641/vzw-opvangcentrum-voor-vogels-en-wilde-dieren-beernem-valkparkiet-1-grijs-278713-main.jpg",
-  "url": "https://www.adopteereendier.be/overigedieren/volierevogels/144472/valkparkiet-3-geel-met-rode-kaakjes"
- },
- {
-  "category": "overigedieren",
   "id": 144245,
   "type": "amfibieen",
   "name": "Axolotl",
