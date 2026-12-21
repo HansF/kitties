@@ -6,8 +6,44 @@
   <atom:link href="https://hansf.github.io/kitties/data/feeds/konijnen-en-knaagdieren.xml" rel="self" type="application/rss+xml"/>
   <description>Newest rabbits &amp; rodents up for adoption on adopteereendier.be</description>
   <language>nl-BE</language>
-  <lastBuildDate>Mon, 21 Dec 2026 09:00:00 +0000</lastBuildDate>
+  <lastBuildDate>Mon, 21 Dec 2026 19:01:00 +0000</lastBuildDate>
   <ttl>60</ttl>
+  <item>
+   <title>Loki (cavia · M · 0 jaar en 1 maand)</title>
+   <link>https://www.adopteereendier.be/konijnen-en-knaagdieren/cavia/145267/loki</link>
+   <guid isPermaLink="false">adopteereendier-145267</guid>
+   <pubDate>Mon, 21 Dec 2026 19:01:00 +0000</pubDate>
+   <category>Rabbits &amp; rodents</category>
+   <description>&lt;p&gt;&lt;img src="https://media.animalshelter.be/319161/cavy-opvang-vzw-loki-277534-main.jpg" alt="Loki" style="max-width:100%"&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;cavia · M · 0 jaar en 1 maand&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Cavy Opvang VZW, Willebroek&lt;/p&gt;</description>
+   <enclosure url="https://media.animalshelter.be/319161/cavy-opvang-vzw-loki-277534-main.jpg" length="0" type="image/jpeg"/>
+  </item>
+  <item>
+   <title>Thor (cavia · M · 0 jaar en 1 maand)</title>
+   <link>https://www.adopteereendier.be/konijnen-en-knaagdieren/cavia/145266/thor</link>
+   <guid isPermaLink="false">adopteereendier-145266</guid>
+   <pubDate>Mon, 21 Dec 2026 19:01:00 +0000</pubDate>
+   <category>Rabbits &amp; rodents</category>
+   <description>&lt;p&gt;&lt;img src="https://media.animalshelter.be/319160/cavy-opvang-vzw-thor-277533-main.jpg" alt="Thor" style="max-width:100%"&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;cavia · M · 0 jaar en 1 maand&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Cavy Opvang VZW, Willebroek&lt;/p&gt;&lt;p&gt;Thor zoekt met zijn broer Loki een thuis.&lt;/p&gt;</description>
+   <enclosure url="https://media.animalshelter.be/319160/cavy-opvang-vzw-thor-277533-main.jpg" length="0" type="image/jpeg"/>
+  </item>
+  <item>
+   <title>Lia (cavia · V · 0 jaar en 1 maand)</title>
+   <link>https://www.adopteereendier.be/konijnen-en-knaagdieren/cavia/145265/lia</link>
+   <guid isPermaLink="false">adopteereendier-145265</guid>
+   <pubDate>Mon, 21 Dec 2026 19:01:00 +0000</pubDate>
+   <category>Rabbits &amp; rodents</category>
+   <description>&lt;p&gt;&lt;img src="https://media.animalshelter.be/319159/cavy-opvang-vzw-lia-277532-main.jpg" alt="Lia" style="max-width:100%"&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;cavia · V · 0 jaar en 1 maand&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Cavy Opvang VZW, Willebroek&lt;/p&gt;</description>
+   <enclosure url="https://media.animalshelter.be/319159/cavy-opvang-vzw-lia-277532-main.jpg" length="0" type="image/jpeg"/>
+  </item>
+  <item>
+   <title>Ria (cavia · V · 2 jaar en 0 maand)</title>
+   <link>https://www.adopteereendier.be/konijnen-en-knaagdieren/cavia/145264/ria</link>
+   <guid isPermaLink="false">adopteereendier-145264</guid>
+   <pubDate>Mon, 21 Dec 2026 19:01:00 +0000</pubDate>
+   <category>Rabbits &amp; rodents</category>
+   <description>&lt;p&gt;&lt;img src="https://media.animalshelter.be/307287/cavy-opvang-vzw-ria-274331-main.jpg" alt="Ria" style="max-width:100%"&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;cavia · V · 2 jaar en 0 maand&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Cavy Opvang VZW, Willebroek&lt;/p&gt;&lt;p&gt;Mama Ria kreeg hier 5 kleintjes doordat ze zwanger werd in haar vorig huisje.&lt;/p&gt;&lt;p&gt;Ze zoekt nog een thuisje met dochter Lia.&lt;/p&gt;&lt;p&gt;Twee dochters vonden samen een thuis en de 2 jongens zoeken ook samen een thuis.&lt;/p&gt;</description>
+   <enclosure url="https://media.animalshelter.be/307287/cavy-opvang-vzw-ria-274331-main.jpg" length="0" type="image/jpeg"/>
+  </item>
   <item>
    <title>Berlin (cavia · V · 5 jaar en 7 maand)</title>
    <link>https://www.adopteereendier.be/konijnen-en-knaagdieren/cavia/145263/berlin</link>
@@ -333,15 +369,6 @@
    <enclosure url="https://media.animalshelter.be/317841/jodipro-vzw-babbel-279173-main.jpg" length="0" type="image/jpeg"/>
   </item>
   <item>
-   <title>Zout (konijn · M)</title>
-   <link>https://www.adopteereendier.be/konijnen-en-knaagdieren/konijn/144832/zout</link>
-   <guid isPermaLink="false">adopteereendier-144832</guid>
-   <pubDate>Sun, 13 Dec 2026 03:00:00 +0000</pubDate>
-   <category>Rabbits &amp; rodents</category>
-   <description>&lt;p&gt;&lt;img src="https://media.animalshelter.be/317682/dierenasiel-ganzeweide-vzw-zout-278130-main.jpg" alt="Zout" style="max-width:100%"&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;konijn · M&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Dierenasiel Ganzeweide vzw, Koksijde-Wulpen&lt;/p&gt;&lt;p&gt;Zout is een sociaal en lief konijntje dat samen met zijn soortgenoot Peper bij ons is toegekomen.&lt;/p&gt;&lt;p&gt;Voor Zout zijn we op zoek naar een fijne thuis waar hij voldoende ruimte krijgt om rond te huppelen, op ontdekking te gaan en volop konijn te zijn.&lt;/p&gt;&lt;p&gt;Omdat konijnen echte groepsdieren zijn, gunnen we Zout graag het gezelschap van een passende soortgenoot. Misschien mag hij zelfs samen met Peper naar een nieuwe thuis vertrekken?&lt;/p&gt;&lt;p&gt;Heb jij een fijn plekje voor deze knappe jongen? Dan horen we graag van jou! 🐰&lt;/p&gt;</description>
-   <enclosure url="https://media.animalshelter.be/317682/dierenasiel-ganzeweide-vzw-zout-278130-main.jpg" length="0" type="image/jpeg"/>
-  </item>
-  <item>
    <title>Petra (konijn · V · 2 jaar en 0 maand)</title>
    <link>https://www.adopteereendier.be/konijnen-en-knaagdieren/konijn/144830/petra</link>
    <guid isPermaLink="false">adopteereendier-144830</guid>
@@ -423,15 +450,6 @@
    <enclosure url="https://media.animalshelter.be/314609/vzw-opvang-knaagje-jay-276778-main.jpg" length="0" type="image/jpeg"/>
   </item>
   <item>
-   <title>Frieda (konijn · V · 1 jaar en 0 maand)</title>
-   <link>https://www.adopteereendier.be/konijnen-en-knaagdieren/konijn/144637/frieda</link>
-   <guid isPermaLink="false">adopteereendier-144637</guid>
-   <pubDate>Wed, 09 Dec 2026 21:06:00 +0000</pubDate>
-   <category>Rabbits &amp; rodents</category>
-   <description>&lt;p&gt;&lt;img src="https://media.animalshelter.be/314659/dierenasiel-ganzeweide-vzw-pompom-277705-main.jpg" alt="Frieda" style="max-width:100%"&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;konijn · V · 1 jaar en 0 maand&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Dierenasiel Ganzeweide vzw, Koksijde-Wulpen&lt;/p&gt;&lt;p&gt;Voor Frieda zijn we op zoek naar een fijne thuis waar ze volop konijn kan zijn. Een ruime leefomgeving waar ze naar hartenlust kan rondhuppelen, graven en op ontdekking kan gaan, is dan ook belangrijk.&lt;/p&gt;&lt;p&gt;Aangezien konijnen sociale dieren zijn, zoeken we voor Frieda bij voorkeur een thuis waar ze gekoppeld kan worden aan een soortgenootje.&lt;/p&gt;&lt;p&gt;Dagelijks vers hooi, lekkere groentjes, voldoende bewegingsruimte en het gezelschap van een soortgenoot: meer heeft Frieda niet nodig om gelukkig te zijn.&lt;/p&gt;&lt;p&gt;Heb jij een fijn plekje voor Frieda? Aarzel dan niet om bij interesse het adoptieformulier in te vullen!&lt;/p&gt;</description>
-   <enclosure url="https://media.animalshelter.be/314659/dierenasiel-ganzeweide-vzw-pompom-277705-main.jpg" length="0" type="image/jpeg"/>
-  </item>
-  <item>
    <title>Cielo (konijn · V · 5 jaar en 1 maand)</title>
    <link>https://www.adopteereendier.be/konijnen-en-knaagdieren/konijn/144612/cielo</link>
    <guid isPermaLink="false">adopteereendier-144612</guid>
@@ -439,24 +457,6 @@
    <category>Rabbits &amp; rodents</category>
    <description>&lt;p&gt;&lt;img src="https://media.animalshelter.be/317042/het-blauwe-kruis-brugge-cielo-277720-main.jpg" alt="Cielo" style="max-width:100%"&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;konijn · V · 5 jaar en 1 maand&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Het Blauwe Kruis Brugge, Brugge&lt;/p&gt;&lt;p&gt;Oreo, Campanita en Cielo werden samen afgestaan wegens een relatiebreuk. Deze konijntjes zijn nog wat op hun hoede en hebben dan ook een rustige benadering nodig. Om die reden plaatsen we ze liever niet bij jonge kindjes. We zoeken voor hen een rustige thuis, waar ze samen naartoe kunnen verhuizen en waar nog een rammelaartje aanwezig is of eventueel apart maar bij een soortgenootje! Een tuintje met voldoende schuilplekjes is van groot belang.&lt;/p&gt;&lt;p&gt;👉 Een konijn is een sociaal dier dat soortgenoten nodig heeft om mee te spelen en knuffelen, aan menselijk contact heeft een konijn niet voldoende. Onze konijnen worden dan ook enkel bij een soortgenoot geplaatst, niet alleen. Een ideale combinatie is een rammelaar met een voedster. Onze rammelaars worden standaard gecastreerd en voedsters gesteriliseerd om ongewenste nestjes te vermijden.&lt;/p&gt;&lt;p&gt;Denk eraan dat de levensverwachting van een konijn tussen de 6 en 14 jaar ligt, dus je verbindt je voor een lange termijn.&lt;/p&gt;&lt;p&gt;Verder is een konijn geen dier dat je permanent opsluit in een hok, de minimale ruimte voor een koppel dwergkonijnen is 4 m². Bij voorkeur beschikken ze over een veilige buitenren waar ze vrij kunnen rondhuppelen.&lt;/p&gt;&lt;p&gt;Tenslotte is een konijn geen geschikt speelgoed of cadeautje voor je kinderen.&lt;/p&gt;&lt;p&gt;📧Interesse in een konijntje? Stuur een mailtje naar asiel.krinkel4@blauwekruis-brugge.be, geef een korte toelichting over hoe het konijntje gehuisvest en verzorgd zal worden, en wij contacteren jou.&lt;/p&gt;</description>
    <enclosure url="https://media.animalshelter.be/317042/het-blauwe-kruis-brugge-cielo-277720-main.jpg" length="0" type="image/jpeg"/>
-  </item>
-  <item>
-   <title>Campanita (konijn · V · 5 jaar en 1 maand)</title>
-   <link>https://www.adopteereendier.be/konijnen-en-knaagdieren/konijn/144611/campanita</link>
-   <guid isPermaLink="false">adopteereendier-144611</guid>
-   <pubDate>Wed, 09 Dec 2026 21:06:00 +0000</pubDate>
-   <category>Rabbits &amp; rodents</category>
-   <description>&lt;p&gt;&lt;img src="https://media.animalshelter.be/317041/het-blauwe-kruis-brugge-campanita-277719-main.jpg" alt="Campanita" style="max-width:100%"&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;konijn · V · 5 jaar en 1 maand&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Het Blauwe Kruis Brugge, Brugge&lt;/p&gt;&lt;p&gt;Oreo, Campanita en Cielo werden samen afgestaan wegens een relatiebreuk. Deze konijntjes zijn nog wat op hun hoede en hebben dan ook een rustige benadering nodig. Om die reden plaatsen we ze liever niet bij jonge kindjes. We zoeken voor hen een rustige thuis, waar ze samen naartoe kunnen verhuizen en waar nog een rammelaartje aanwezig is of eventueel apart maar bij een soortgenootje! Een tuintje met voldoende schuilplekjes is van groot belang.&lt;/p&gt;&lt;p&gt;👉 Een konijn is een sociaal dier dat soortgenoten nodig heeft om mee te spelen en knuffelen, aan menselijk contact heeft een konijn niet voldoende. Onze konijnen worden dan ook enkel bij een soortgenoot geplaatst, niet alleen. Een ideale combinatie is een rammelaar met een voedster. Onze rammelaars worden standaard gecastreerd en voedsters gesteriliseerd om ongewenste nestjes te vermijden.&lt;/p&gt;&lt;p&gt;Denk eraan dat de levensverwachting van een konijn tussen de 6 en 14 jaar ligt, dus je verbindt je voor een lange termijn.&lt;/p&gt;&lt;p&gt;Verder is een konijn geen dier dat je permanent opsluit in een hok, de minimale ruimte voor een koppel dwergkonijnen is 4 m². Bij voorkeur beschikken ze over een veilige buitenren waar ze vrij kunnen rondhuppelen.&lt;/p&gt;&lt;p&gt;Tenslotte is een konijn geen geschikt speelgoed of cadeautje voor je kinderen.&lt;/p&gt;&lt;p&gt;📧Interesse in een konijntje? Stuur een mailtje naar asiel.krinkel4@blauwekruis-brugge.be, geef een korte toelichting over hoe het konijntje gehuisvest en verzorgd zal worden, en wij contacteren jou.&lt;/p&gt;</description>
-   <enclosure url="https://media.animalshelter.be/317041/het-blauwe-kruis-brugge-campanita-277719-main.jpg" length="0" type="image/jpeg"/>
-  </item>
-  <item>
-   <title>Oreo (konijn · M · 4 jaar en 10 maand)</title>
-   <link>https://www.adopteereendier.be/konijnen-en-knaagdieren/konijn/144610/oreo</link>
-   <guid isPermaLink="false">adopteereendier-144610</guid>
-   <pubDate>Wed, 09 Dec 2026 21:06:00 +0000</pubDate>
-   <category>Rabbits &amp; rodents</category>
-   <description>&lt;p&gt;&lt;img src="https://media.animalshelter.be/317040/het-blauwe-kruis-brugge-oreo-277718-main.jpg" alt="Oreo" style="max-width:100%"&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;konijn · M · 4 jaar en 10 maand&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Het Blauwe Kruis Brugge, Brugge&lt;/p&gt;&lt;p&gt;Oreo, Campanita en Cielo werden samen afgestaan wegens een relatiebreuk. Deze konijntjes zijn nog wat op hun hoede en hebben dan ook een rustige benadering nodig. Om die reden plaatsen we ze liever niet bij jonge kindjes. We zoeken voor hen een rustige thuis, waar ze samen naartoe kunnen verhuizen en waar nog een rammelaartje aanwezig is of eventueel apart maar bij een soortgenootje! Een tuintje met voldoende schuilplekjes is van groot belang.&lt;/p&gt;&lt;p&gt;👉 Een konijn is een sociaal dier dat soortgenoten nodig heeft om mee te spelen en knuffelen, aan menselijk contact heeft een konijn niet voldoende. Onze konijnen worden dan ook enkel bij een soortgenoot geplaatst, niet alleen. Een ideale combinatie is een rammelaar met een voedster. Onze rammelaars worden standaard gecastreerd en voedsters gesteriliseerd om ongewenste nestjes te vermijden.&lt;/p&gt;&lt;p&gt;Denk eraan dat de levensverwachting van een konijn tussen de 6 en 14 jaar ligt, dus je verbindt je voor een lange termijn.&lt;/p&gt;&lt;p&gt;Verder is een konijn geen dier dat je permanent opsluit in een hok, de minimale ruimte voor een koppel dwergkonijnen is 4 m². Bij voorkeur beschikken ze over een veilige buitenren waar ze vrij kunnen rondhuppelen.&lt;/p&gt;&lt;p&gt;Tenslotte is een konijn geen geschikt speelgoed of cadeautje voor je kinderen.&lt;/p&gt;&lt;p&gt;📧Interesse in een konijntje? Stuur een mailtje naar asiel.krinkel4@blauwekruis-brugge.be, geef een korte toelichting over hoe het konijntje gehuisvest en verzorgd zal worden, en wij contacteren jou.&lt;/p&gt;</description>
-   <enclosure url="https://media.animalshelter.be/317040/het-blauwe-kruis-brugge-oreo-277718-main.jpg" length="0" type="image/jpeg"/>
   </item>
  </channel>
 </rss>
