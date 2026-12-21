@@ -6,8 +6,17 @@
   <atom:link href="https://hansf.github.io/kitties/data/feeds/konijnen-en-knaagdieren.xml" rel="self" type="application/rss+xml"/>
   <description>Newest rabbits &amp; rodents up for adoption on adopteereendier.be</description>
   <language>nl-BE</language>
-  <lastBuildDate>Sun, 20 Dec 2026 18:27:00 +0000</lastBuildDate>
+  <lastBuildDate>Mon, 21 Dec 2026 09:00:00 +0000</lastBuildDate>
   <ttl>60</ttl>
+  <item>
+   <title>Berlin (cavia · V · 5 jaar en 7 maand)</title>
+   <link>https://www.adopteereendier.be/konijnen-en-knaagdieren/cavia/145263/berlin</link>
+   <guid isPermaLink="false">adopteereendier-145263</guid>
+   <pubDate>Mon, 21 Dec 2026 09:00:00 +0000</pubDate>
+   <category>Rabbits &amp; rodents</category>
+   <description>&lt;p&gt;&lt;img src="https://media.animalshelter.be/319154/cavy-opvang-vzw-berlin-279613-main.jpg" alt="Berlin" style="max-width:100%"&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;cavia · V · 5 jaar en 7 maand&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Cavy Opvang VZW, Willebroek&lt;/p&gt;&lt;p&gt;Berlin verloor haar 4 andere vriendjes door ouderdom en zoekt daarom hier nog een nieuwe thuis.&lt;/p&gt;</description>
+   <enclosure url="https://media.animalshelter.be/319154/cavy-opvang-vzw-berlin-279613-main.jpg" length="0" type="image/jpeg"/>
+  </item>
   <item>
    <title>Mannetjes konijn 6 (konijn · M)</title>
    <link>https://www.adopteereendier.be/konijnen-en-knaagdieren/konijn/145234/mannetjes-konijn-6</link>
@@ -396,21 +405,21 @@
    <enclosure url="https://media.animalshelter.be/317219/vzw-opvang-knaagje-lesly-278613-main.jpg" length="0" type="image/jpeg"/>
   </item>
   <item>
-   <title>Dino (konijn · M · 0 jaar en 7 maand)</title>
+   <title>Dino (konijn · M · 0 jaar en 8 maand)</title>
    <link>https://www.adopteereendier.be/konijnen-en-knaagdieren/konijn/144653/dino</link>
    <guid isPermaLink="false">adopteereendier-144653</guid>
    <pubDate>Wed, 09 Dec 2026 21:06:00 +0000</pubDate>
    <category>Rabbits &amp; rodents</category>
-   <description>&lt;p&gt;&lt;img src="https://media.animalshelter.be/314607/vzw-opvang-knaagje-dino-276804-main.jpg" alt="Dino" style="max-width:100%"&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;konijn · M · 0 jaar en 7 maand&lt;/b&gt;&lt;/p&gt;&lt;p&gt;VZW Opvang Knaagje, Oud-Turnhout&lt;/p&gt;</description>
+   <description>&lt;p&gt;&lt;img src="https://media.animalshelter.be/314607/vzw-opvang-knaagje-dino-276804-main.jpg" alt="Dino" style="max-width:100%"&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;konijn · M · 0 jaar en 8 maand&lt;/b&gt;&lt;/p&gt;&lt;p&gt;VZW Opvang Knaagje, Oud-Turnhout&lt;/p&gt;</description>
    <enclosure url="https://media.animalshelter.be/314607/vzw-opvang-knaagje-dino-276804-main.jpg" length="0" type="image/jpeg"/>
   </item>
   <item>
-   <title>Jay (konijn · M · 0 jaar en 7 maand)</title>
+   <title>Jay (konijn · M · 0 jaar en 8 maand)</title>
    <link>https://www.adopteereendier.be/konijnen-en-knaagdieren/konijn/144652/jay</link>
    <guid isPermaLink="false">adopteereendier-144652</guid>
    <pubDate>Wed, 09 Dec 2026 21:06:00 +0000</pubDate>
    <category>Rabbits &amp; rodents</category>
-   <description>&lt;p&gt;&lt;img src="https://media.animalshelter.be/314609/vzw-opvang-knaagje-jay-276778-main.jpg" alt="Jay" style="max-width:100%"&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;konijn · M · 0 jaar en 7 maand&lt;/b&gt;&lt;/p&gt;&lt;p&gt;VZW Opvang Knaagje, Oud-Turnhout&lt;/p&gt;</description>
+   <description>&lt;p&gt;&lt;img src="https://media.animalshelter.be/314609/vzw-opvang-knaagje-jay-276778-main.jpg" alt="Jay" style="max-width:100%"&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;konijn · M · 0 jaar en 8 maand&lt;/b&gt;&lt;/p&gt;&lt;p&gt;VZW Opvang Knaagje, Oud-Turnhout&lt;/p&gt;</description>
    <enclosure url="https://media.animalshelter.be/314609/vzw-opvang-knaagje-jay-276778-main.jpg" length="0" type="image/jpeg"/>
   </item>
   <item>
@@ -448,15 +457,6 @@
    <category>Rabbits &amp; rodents</category>
    <description>&lt;p&gt;&lt;img src="https://media.animalshelter.be/317040/het-blauwe-kruis-brugge-oreo-277718-main.jpg" alt="Oreo" style="max-width:100%"&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;konijn · M · 4 jaar en 10 maand&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Het Blauwe Kruis Brugge, Brugge&lt;/p&gt;&lt;p&gt;Oreo, Campanita en Cielo werden samen afgestaan wegens een relatiebreuk. Deze konijntjes zijn nog wat op hun hoede en hebben dan ook een rustige benadering nodig. Om die reden plaatsen we ze liever niet bij jonge kindjes. We zoeken voor hen een rustige thuis, waar ze samen naartoe kunnen verhuizen en waar nog een rammelaartje aanwezig is of eventueel apart maar bij een soortgenootje! Een tuintje met voldoende schuilplekjes is van groot belang.&lt;/p&gt;&lt;p&gt;👉 Een konijn is een sociaal dier dat soortgenoten nodig heeft om mee te spelen en knuffelen, aan menselijk contact heeft een konijn niet voldoende. Onze konijnen worden dan ook enkel bij een soortgenoot geplaatst, niet alleen. Een ideale combinatie is een rammelaar met een voedster. Onze rammelaars worden standaard gecastreerd en voedsters gesteriliseerd om ongewenste nestjes te vermijden.&lt;/p&gt;&lt;p&gt;Denk eraan dat de levensverwachting van een konijn tussen de 6 en 14 jaar ligt, dus je verbindt je voor een lange termijn.&lt;/p&gt;&lt;p&gt;Verder is een konijn geen dier dat je permanent opsluit in een hok, de minimale ruimte voor een koppel dwergkonijnen is 4 m². Bij voorkeur beschikken ze over een veilige buitenren waar ze vrij kunnen rondhuppelen.&lt;/p&gt;&lt;p&gt;Tenslotte is een konijn geen geschikt speelgoed of cadeautje voor je kinderen.&lt;/p&gt;&lt;p&gt;📧Interesse in een konijntje? Stuur een mailtje naar asiel.krinkel4@blauwekruis-brugge.be, geef een korte toelichting over hoe het konijntje gehuisvest en verzorgd zal worden, en wij contacteren jou.&lt;/p&gt;</description>
    <enclosure url="https://media.animalshelter.be/317040/het-blauwe-kruis-brugge-oreo-277718-main.jpg" length="0" type="image/jpeg"/>
-  </item>
-  <item>
-   <title>Ninja (konijn · M)</title>
-   <link>https://www.adopteereendier.be/konijnen-en-knaagdieren/konijn/144599/ninja</link>
-   <guid isPermaLink="false">adopteereendier-144599</guid>
-   <pubDate>Wed, 09 Dec 2026 05:51:00 +0000</pubDate>
-   <category>Rabbits &amp; rodents</category>
-   <description>&lt;p&gt;&lt;img src="https://media.animalshelter.be/317028/furevercatz-asiel-vzw-ninja-278889-main.jpg" alt="Ninja" style="max-width:100%"&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;konijn · M&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Furevercatz asiel vzw, Ardooie&lt;/p&gt;&lt;p&gt;Lief binnenkonijn. Gecastreerd en gevaccineerd. Is zeer sociaal en lief! Zoekt een vriendinnetje om mee gelukkig te worden! Is ook vrij proper in de kattenbak. Ninja verblijft momenteel in een gastgezin in Ardooie. Indien interesse gelieve telefonisch contact op te nemen tussen 9u en 18u behalve op zondag en maandag.&lt;/p&gt;</description>
-   <enclosure url="https://media.animalshelter.be/317028/furevercatz-asiel-vzw-ninja-278889-main.jpg" length="0" type="image/jpeg"/>
   </item>
  </channel>
 </rss>
