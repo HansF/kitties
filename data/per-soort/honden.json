@@ -1,6 +1,23 @@
 [
  {
   "category": "honden",
+  "id": 145357,
+  "type": "",
+  "name": "Jack",
+  "breed": "Rottweiler",
+  "sex": "Reu",
+  "age": "2 jaar en 9 maand",
+  "summary": "Maak kennis met onze knuffelbeer van bijna drie jaar – een prachtige Rottweiler met een groot hart en een zachte blik. ❤️ Hij is super...",
+  "shelter": "VZW Dierenhart",
+  "location": "KORTENAKEN",
+  "lat": 50.89471,
+  "lon": 5.040647,
+  "badge": "",
+  "image": "https://media.animalshelter.be/310092/de-zorghoeve-vzw-jack-275186-main.jpg",
+  "url": "https://www.adopteereendier.be/honden/145357/jack"
+ },
+ {
+  "category": "honden",
   "id": 145346,
   "type": "",
   "name": "TYSON",
@@ -185,23 +202,6 @@
   "badge": "",
   "image": "https://media.animalshelter.be/319247/sint-hubertus-vzw-snuf-273017-main.jpg",
   "url": "https://www.adopteereendier.be/honden/145289/snuf"
- },
- {
-  "category": "honden",
-  "id": 145288,
-  "type": "",
-  "name": "Marieke",
-  "breed": "Teckel",
-  "sex": "Teef",
-  "age": "2 jaar en 3 maand",
-  "summary": "Hallo ik ben Marieke. Een teckelmeisje van 2 jaar oud. Ik ben heel lief en ben een echt plakijzertje. Het liefste lig ik tegen je...",
-  "shelter": "VZW De Gouden Pootjes",
-  "location": "LUMMEN",
-  "lat": 50.995302,
-  "lon": 5.183281,
-  "badge": "",
-  "image": "https://media.animalshelter.be/316097/vzw-de-gouden-pootjes-marieke-278447-main.jpg",
-  "url": "https://www.adopteereendier.be/honden/145288/marieke"
  },
  {
   "category": "honden",
@@ -1052,23 +1052,6 @@
   "badge": "",
   "image": "https://media.animalshelter.be/317296/dierenasiel-genk-vzw-otis-274042-main.jpg",
   "url": "https://www.adopteereendier.be/honden/144705/otis"
- },
- {
-  "category": "honden",
-  "id": 144696,
-  "type": "",
-  "name": "Snoopy",
-  "breed": "Chihuahua",
-  "sex": "Reu",
-  "age": "11 jaar en 8 maand",
-  "summary": "Dit oudje is een ware liefdes‑ en gezelschaps hondje, al zijn er 11 jaar gepasseerd, hij heeft nog steeds een schattig hart en een hele specifieke...",
-  "shelter": "VZW Dierenhart",
-  "location": "KORTENAKEN",
-  "lat": 50.89471,
-  "lon": 5.040647,
-  "badge": "",
-  "image": "https://media.animalshelter.be/309827/de-zorghoeve-vzw-snoopy-274774-main.jpg",
-  "url": "https://www.adopteereendier.be/honden/144696/snoopy"
  },
  {
   "category": "honden",
