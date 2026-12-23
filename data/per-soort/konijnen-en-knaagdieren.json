@@ -5373,23 +5373,6 @@
  },
  {
   "category": "konijnen-en-knaagdieren",
-  "id": 137420,
-  "type": "konijn",
-  "name": "Fluffie",
-  "breed": "-",
-  "sex": "M",
-  "age": "9 jaar en 4 maand",
-  "summary": "Fluffie verblijft in Bevel (Nijlen), hij is een gecastreerde ram van ongeveer 9 jaar. Een super lief en aanhankelijk konijntje. Hij geniet echt van aaitjes...",
-  "shelter": "Jodipro vzw",
-  "location": "HOBOKEN",
-  "lat": 51.17963,
-  "lon": 4.368176,
-  "badge": "",
-  "image": "https://media.animalshelter.be/293398/jodipro-vzw-fluffie-266171-main.jpg",
-  "url": "https://www.adopteereendier.be/konijnen-en-knaagdieren/konijn/137420/fluffie"
- },
- {
-  "category": "konijnen-en-knaagdieren",
   "id": 136963,
   "type": "cavia",
   "name": "Churchill",

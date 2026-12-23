@@ -1,6 +1,57 @@
 [
  {
   "category": "honden",
+  "id": 145370,
+  "type": "",
+  "name": "Fleur",
+  "breed": "Amerikaanse Akita",
+  "sex": "Teef",
+  "age": "3 jaar en 11 maand",
+  "summary": "Over de naam van deze knappe dame bestaat binnen ons team nog enige onenigheid. Bij haar inbeslagname was de politie ervan overtuigd dat ze Floor...",
+  "shelter": "Veeweyde vzw",
+  "location": "WEELDE",
+  "lat": 51.400126,
+  "lon": 4.953495,
+  "badge": "",
+  "image": "https://media.animalshelter.be/319549/veeweyde-vzw-fleur-278827-main.webp",
+  "url": "https://www.adopteereendier.be/honden/145370/fleur"
+ },
+ {
+  "category": "honden",
+  "id": 145369,
+  "type": "",
+  "name": "Snoopy",
+  "breed": "Fox Terrier",
+  "sex": "Reu",
+  "age": "2 jaar en 3 maand",
+  "summary": "Voor Snoopy, een Jack Russell van 2 jaar en 3 maanden oud, zijn we op zoek naar een rustige, liefdevolle thuis. Snoopy heeft in het...",
+  "shelter": "Dierenasiel Ganzeweide vzw",
+  "location": "KOKSIJDE-WULPEN",
+  "lat": 51.111953,
+  "lon": 2.679325,
+  "badge": "",
+  "image": "https://media.animalshelter.be/319551/dierenasiel-ganzeweide-vzw-snoopy-279954-main.jpg",
+  "url": "https://www.adopteereendier.be/honden/145369/snoopy"
+ },
+ {
+  "category": "honden",
+  "id": 145365,
+  "type": "",
+  "name": "Hond",
+  "breed": "Canis Vulgaris",
+  "sex": "Reu",
+  "age": "4 jaar en 7 maand",
+  "summary": "Deze lieve, aanhankelijke jongen is op zoek naar een warme thuis waar hij veel aandacht en liefde krijgt. Hij werd gevonden, maar helaas was zijn...",
+  "shelter": "Dierencentrum Waasland",
+  "location": "BEVEREN",
+  "lat": 51.189127,
+  "lon": 4.227183,
+  "badge": "",
+  "image": "https://media.animalshelter.be/319518/dierencentrum-waasland-hond-279949-main.jpg",
+  "url": "https://www.adopteereendier.be/honden/145365/hond"
+ },
+ {
+  "category": "honden",
   "id": 145357,
   "type": "",
   "name": "Jack",
@@ -239,23 +290,6 @@
  },
  {
   "category": "honden",
-  "id": 145284,
-  "type": "",
-  "name": "Jack",
-  "breed": "Canis Vulgaris",
-  "sex": "Reu",
-  "age": "7 jaar en 7 maand",
-  "summary": "Jack - Kruising Boerenfox Reu gecastreerd - °10/05/2019 - Middelgroot Jack is een rustige en lieve hond, die in nieuwe situaties aanvankelijk wat onzeker en afwachtend...",
-  "shelter": "Animal Trust Vzw",
-  "location": "MELLE",
-  "lat": 50.982677,
-  "lon": 3.819499,
-  "badge": "",
-  "image": "https://media.animalshelter.be/319217/animal-trust-vzw-jack-279441-main.jpg",
-  "url": "https://www.adopteereendier.be/honden/145284/jack"
- },
- {
-  "category": "honden",
   "id": 145261,
   "type": "",
   "name": "Tejo",
@@ -355,23 +389,6 @@
   "badge": "",
   "image": "https://media.animalshelter.be/318959/helping-dogs-vzw-pip-279674-main.jpg",
   "url": "https://www.adopteereendier.be/honden/145203/pip"
- },
- {
-  "category": "honden",
-  "id": 145202,
-  "type": "",
-  "name": "Missy",
-  "breed": "American bully",
-  "sex": "Teef",
-  "age": "1 jaar en 9 maand",
-  "summary": "Missy is een lieve American Bully-teefje van 1 jaar en 8 maanden oud. Ze heeft een ontzettend zacht en vriendelijk karakter en kan goed overweg...",
-  "shelter": "Dierenasiel Ieper vzw",
-  "location": "IEPER",
-  "lat": 50.842494,
-  "lon": 2.88475,
-  "badge": "",
-  "image": "https://media.animalshelter.be/318640/dierenasiel-ieper-vzw-missy-279409-main.jpg",
-  "url": "https://www.adopteereendier.be/honden/145202/missy"
  },
  {
   "category": "honden",
@@ -576,23 +593,6 @@
   "badge": "",
   "image": "https://media.animalshelter.be/318679/sint-hubertus-vzw-sonic-277968-main.jpg",
   "url": "https://www.adopteereendier.be/honden/145114/sonic"
- },
- {
-  "category": "honden",
-  "id": 145082,
-  "type": "",
-  "name": "Çuni - Aanvragen afgesloten",
-  "breed": "Golden Retriever",
-  "sex": "Reu",
-  "age": "6 jaar en 2 maand",
-  "summary": "Interesse in CUNI? Bekijk dan zeker de volgende pagina en klik door naar onze vragenlijst. Enkel op deze manier komt uw aanvraag bij ons terecht!...",
-  "shelter": "Vzw Dierenvrienden St-Truiden",
-  "location": "SINT-TRUIDEN",
-  "lat": 50.81316,
-  "lon": 5.21196,
-  "badge": "",
-  "image": "https://media.animalshelter.be/316990/vzw-dierenvrienden-st-truiden-cuni-278503-main.jpg",
-  "url": "https://www.adopteereendier.be/honden/145082/cuni-aanvragen-afgesloten"
  },
  {
   "category": "honden",
@@ -846,7 +846,7 @@
   "lat": 50.798219,
   "lon": 3.356363,
   "badge": "",
-  "image": "https://media.animalshelter.be/316883/dierenasiel-vzw-de-leiestreek-loki-275868-main.jpg",
+  "image": "https://media.animalshelter.be/319515/dierenasiel-vzw-de-leiestreek-loki-275868-main.jpg",
   "url": "https://www.adopteereendier.be/honden/144821/loki"
  },
  {
@@ -1035,23 +1035,6 @@
   "badge": "",
   "image": "https://media.animalshelter.be/317400/vzw-dierenbescherming-meetjesland-charlowietje-269393-main.jpg",
   "url": "https://www.adopteereendier.be/honden/144752/charlowietje"
- },
- {
-  "category": "honden",
-  "id": 144705,
-  "type": "",
-  "name": "Otis",
-  "breed": "Beagle",
-  "sex": "Reu",
-  "age": "1 jaar en 3 maand",
-  "summary": "Kan met andere honden: eventueel bij een stabiele teef Kan met katten: ja Kan op een appartement: nee, huis met een tuin Kan met kinderen:...",
-  "shelter": "Dierenasiel Genk Vzw",
-  "location": "GENK",
-  "lat": 50.967031,
-  "lon": 5.486767,
-  "badge": "",
-  "image": "https://media.animalshelter.be/317296/dierenasiel-genk-vzw-otis-274042-main.jpg",
-  "url": "https://www.adopteereendier.be/honden/144705/otis"
  },
  {
   "category": "honden",
@@ -1446,23 +1429,6 @@
  },
  {
   "category": "honden",
-  "id": 144420,
-  "type": "",
-  "name": "Edmond (ex-proefbeagle)",
-  "breed": "Beagle",
-  "sex": "Reu",
-  "age": "5 jaar en 4 maand",
-  "summary": "Edmond is één van de lieve ex-proefbeagles die zeer binnenkort op zoek gaan naar een eigen mandje. Volg ons op Facebook of Instagram voor meer foto's! Wereldwijd worden er...",
-  "shelter": "AWP Animal Welfare Projects vzw",
-  "location": "WOMMELGEM",
-  "lat": 51.199706,
-  "lon": 4.535696,
-  "badge": "",
-  "image": "https://media.animalshelter.be/316524/awp-animal-welfare-projects-vzw-edmond-ex-proefbeagle-278672-main.png",
-  "url": "https://www.adopteereendier.be/honden/144420/edmond-ex-proefbeagle"
- },
- {
-  "category": "honden",
   "id": 144362,
   "type": "",
   "name": "Ziva",
@@ -1613,23 +1579,6 @@
   "badge": "",
   "image": "https://media.animalshelter.be/299732/dierenasiel-regio-roeselare-lex-ibn-270279-main.jpg",
   "url": "https://www.adopteereendier.be/honden/144225/lex"
- },
- {
-  "category": "honden",
-  "id": 144220,
-  "type": "",
-  "name": "Frank the pug (Voldoende aanvr...",
-  "breed": "Mopshond",
-  "sex": "Reu",
-  "age": "1 jaar en 0 maand",
-  "summary": "Maak kennis met Frank! Frank is een lieve, jonge mopshond met een enthousiast karakter en een hartje vol liefde! Hij gaat heel graag wandelen en...",
-  "shelter": "Dierenasiel Regio Roeselare",
-  "location": "ROESELARE",
-  "lat": 50.955745,
-  "lon": 3.100748,
-  "badge": "",
-  "image": "https://media.animalshelter.be/315639/dierenasiel-regio-roeselare-frank-the-pug-ibn-270286-main.jpg",
-  "url": "https://www.adopteereendier.be/honden/144220/frank-the-pug-voldoende-aanvragen"
  },
  {
   "category": "honden",
@@ -2223,7 +2172,7 @@
   "lat": 51.221443,
   "lon": 2.921074,
   "badge": "",
-  "image": "https://media.animalshelter.be/313253/het-blauwe-kruis-van-de-kust-george-276971-main.jpg",
+  "image": "https://media.animalshelter.be/319554/het-blauwe-kruis-van-de-kust-george-276971-main.jpg",
   "url": "https://www.adopteereendier.be/honden/143498/george"
  },
  {
@@ -2514,23 +2463,6 @@
   "badge": "",
   "image": "https://media.animalshelter.be/312740/dierenasiel-schoten-vzw-bentley-276816-main.jpg",
   "url": "https://www.adopteereendier.be/honden/143268/bentley"
- },
- {
-  "category": "honden",
-  "id": 143263,
-  "type": "",
-  "name": "Marie",
-  "breed": "Bordeaux Dog",
-  "sex": "Teef",
-  "age": "7 jaar en 2 maand",
-  "summary": "Maak kennis met Marie, Marie kwam ons asiel binnen als inbeslagname wegens zware verwaarlozing. Bij binnenkomst was ze zwaar ondervoed en was ze een...",
-  "shelter": "Het Blauwe Kruis van de Kust",
-  "location": "OOSTENDE",
-  "lat": 51.221443,
-  "lon": 2.921074,
-  "badge": "",
-  "image": "https://media.animalshelter.be/312737/het-blauwe-kruis-van-de-kust-marie-270225-main.jpg",
-  "url": "https://www.adopteereendier.be/honden/143263/marie"
  },
  {
   "category": "honden",
@@ -5538,7 +5470,7 @@
   "lat": 51.221443,
   "lon": 2.921074,
   "badge": "",
-  "image": "https://media.animalshelter.be/266896/het-blauwe-kruis-van-de-kust-val-243993-main.jpg",
+  "image": "https://media.animalshelter.be/319558/het-blauwe-kruis-van-de-kust-val-243993-main.jpg",
   "url": "https://www.adopteereendier.be/honden/127805/val"
  },
  {
@@ -6694,7 +6626,7 @@
   "lat": 51.221443,
   "lon": 2.921074,
   "badge": "",
-  "image": "https://media.animalshelter.be/191245/het-blauwe-kruis-van-de-kust-haycko-151158-main.png",
+  "image": "https://media.animalshelter.be/319581/het-blauwe-kruis-van-de-kust-haycko-151158-main.jpg",
   "url": "https://www.adopteereendier.be/honden/123644/haycko"
  },
  {
