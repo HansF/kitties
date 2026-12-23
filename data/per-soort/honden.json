@@ -1,6 +1,23 @@
 [
  {
   "category": "honden",
+  "id": 145385,
+  "type": "",
+  "name": "Nick",
+  "breed": "Canis Vulgaris",
+  "sex": "Reu",
+  "age": "5 jaar en 2 maand",
+  "summary": "Nick wil zo graag terug ergens thuishoren... Vijf jaar lang woonde Nick, een beaglekruising, in Portugal. Hij had een baasje en een vertrouwd leven. Toen...",
+  "shelter": "Dierenasiel vzw De Leiestreek",
+  "location": "ZWEVEGEM",
+  "lat": 50.798219,
+  "lon": 3.356363,
+  "badge": "",
+  "image": "https://media.animalshelter.be/315299/dierenasiel-vzw-de-leiestreek-nicky-277629-main.jpg",
+  "url": "https://www.adopteereendier.be/honden/145385/nick"
+ },
+ {
+  "category": "honden",
   "id": 145370,
   "type": "",
   "name": "Fleur",
@@ -126,7 +143,7 @@
   "breed": "Teckel",
   "sex": "Reu",
   "age": "1 jaar en 2 maand",
-  "summary": "Yul (spreek uit als ‘Jules’) werd in 2025 geboren en is dus nog in volle ontwikkeling. Toch moet hij door omstandigheden al op zoek naar...",
+  "summary": "Yul werd in 2025 geboren en is dus nog in volle ontwikkeling. Toch moet hij door omstandigheden al op zoek naar een nieuwe thuis. In...",
   "shelter": "Together Alive vzw - De wereld van Nellie",
   "location": "HERSELT",
   "lat": 51.047376,
@@ -253,23 +270,6 @@
   "badge": "",
   "image": "https://media.animalshelter.be/319247/sint-hubertus-vzw-snuf-273017-main.jpg",
   "url": "https://www.adopteereendier.be/honden/145289/snuf"
- },
- {
-  "category": "honden",
-  "id": 145286,
-  "type": "",
-  "name": "Bolt",
-  "breed": "Duitse Herdershond",
-  "sex": "Teef",
-  "age": "0 jaar en 3 maand",
-  "summary": "Bolt - Duitse Herder Bolt is een energieke pup die nog volop in ontwikkeling is en zeker nog nood heeft aan verdere opvoeding, begeleiding en...",
-  "shelter": "Animal Trust Vzw",
-  "location": "MELLE",
-  "lat": 50.982677,
-  "lon": 3.819499,
-  "badge": "",
-  "image": "https://media.animalshelter.be/319218/animal-trust-vzw-bolt-279817-main.jpg",
-  "url": "https://www.adopteereendier.be/honden/145286/bolt"
  },
  {
   "category": "honden",
