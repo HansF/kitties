@@ -681,23 +681,6 @@
  },
  {
   "category": "weidedieren",
-  "id": 142364,
-  "type": "pluimvee",
-  "name": "Grote haan 1",
-  "breed": "-",
-  "sex": "M",
-  "age": "",
-  "summary": "",
-  "shelter": "VZW Dierenhart",
-  "location": "KORTENAKEN",
-  "lat": 50.89471,
-  "lon": 5.040647,
-  "badge": "",
-  "image": "https://media.animalshelter.be/309807/de-zorghoeve-vzw-grote-haan-1-238328-main.jpg",
-  "url": "https://www.adopteereendier.be/weidedieren/pluimvee/142364/grote-haan-1"
- },
- {
-  "category": "weidedieren",
   "id": 142356,
   "type": "pluimvee",
   "name": "Haan 6",
