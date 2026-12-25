@@ -1,6 +1,23 @@
 [
  {
   "category": "honden",
+  "id": 145474,
+  "type": "",
+  "name": "Lilou",
+  "breed": "Yorkshire Terrier",
+  "sex": "Teef",
+  "age": "6 jaar en 0 maand",
+  "summary": "💛 Lilou zoekt een gouden mandje 💛 Lilou heeft in haar leven nog niet veel gekend, behalve pupjes opbrengen. Nu is het tijd dat ze...",
+  "shelter": "VZW De Gouden Pootjes",
+  "location": "LUMMEN",
+  "lat": 50.995302,
+  "lon": 5.183281,
+  "badge": "",
+  "image": "https://media.animalshelter.be/319876/vzw-de-gouden-pootjes-lilou-278002-main.jpg",
+  "url": "https://www.adopteereendier.be/honden/145474/lilou"
+ },
+ {
+  "category": "honden",
   "id": 145470,
   "type": "",
   "name": "Pepper",
@@ -64,7 +81,7 @@
   "lat": 50.9493,
   "lon": 4.42348,
   "badge": "",
-  "image": "https://media.animalshelter.be/319816/pootjesparadijs-vzw-wafla-280052-main.jpg",
+  "image": "https://media.animalshelter.be/319837/pootjesparadijs-vzw-wafla-280052-main.jpg",
   "url": "https://www.adopteereendier.be/honden/145466/wafla"
  },
  {
@@ -948,7 +965,7 @@
   "lat": 50.9493,
   "lon": 4.42348,
   "badge": "",
-  "image": "https://media.animalshelter.be/317523/pootjesparadijs-vzw-rex-274592-main.jpg",
+  "image": "https://media.animalshelter.be/319856/pootjesparadijs-vzw-rex-274592-main.jpg",
   "url": "https://www.adopteereendier.be/honden/144868/rex"
  },
  {
