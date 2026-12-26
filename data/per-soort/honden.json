@@ -1,6 +1,23 @@
 [
  {
   "category": "honden",
+  "id": 145487,
+  "type": "",
+  "name": "Tima",
+  "breed": "Amerikaanse Staffordshire Terrier",
+  "sex": "Reu",
+  "age": "1 jaar en 3 maand",
+  "summary": "Maak kennis met Tima, een prachtige American Stafford van 1 jaar oud. Tima is een ongecastreerde reu met een ontzettend lief en enthousiast karakter. Hij...",
+  "shelter": "Dierenasiel Ieper vzw",
+  "location": "IEPER",
+  "lat": 50.842494,
+  "lon": 2.88475,
+  "badge": "",
+  "image": "https://media.animalshelter.be/319912/dierenasiel-ieper-vzw-tima-279966-main.jpg",
+  "url": "https://www.adopteereendier.be/honden/145487/tima"
+ },
+ {
+  "category": "honden",
   "id": 145479,
   "type": "",
   "name": "Paco",
