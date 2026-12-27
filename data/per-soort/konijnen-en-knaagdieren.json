@@ -1,6 +1,23 @@
 [
  {
   "category": "konijnen-en-knaagdieren",
+  "id": 145510,
+  "type": "cavia",
+  "name": "Maggie",
+  "breed": "-",
+  "sex": "V",
+  "age": "0 jaar en 8 maand",
+  "summary": "Vanaf midden januari beschikbaar",
+  "shelter": "Cavy Opvang VZW",
+  "location": "WILLEBROEK",
+  "lat": 51.057039,
+  "lon": 4.364587,
+  "badge": "",
+  "image": "https://media.animalshelter.be/308762/cavy-opvang-vzw-maggie-274978-main.jpg",
+  "url": "https://www.adopteereendier.be/konijnen-en-knaagdieren/cavia/145510/maggie"
+ },
+ {
+  "category": "konijnen-en-knaagdieren",
   "id": 145496,
   "type": "konijn",
   "name": "Barolo",
@@ -1021,23 +1038,6 @@
  },
  {
   "category": "konijnen-en-knaagdieren",
-  "id": 144830,
-  "type": "konijn",
-  "name": "Petra",
-  "breed": "-",
-  "sex": "V",
-  "age": "2 jaar en 0 maand",
-  "summary": "",
-  "shelter": "VZW Opvang Knaagje",
-  "location": "OUD-TURNHOUT",
-  "lat": 51.350614,
-  "lon": 4.982702,
-  "badge": "",
-  "image": "https://media.animalshelter.be/317675/vzw-opvang-knaagje-petra-278606-main.jpg",
-  "url": "https://www.adopteereendier.be/konijnen-en-knaagdieren/konijn/144830/petra"
- },
- {
-  "category": "konijnen-en-knaagdieren",
   "id": 144829,
   "type": "konijn",
   "name": "Mokka",
@@ -1902,23 +1902,6 @@
   "badge": "",
   "image": "https://media.animalshelter.be/314569/natuurhulpcentrum-vzw-cavia-277678-main.jpg",
   "url": "https://www.adopteereendier.be/konijnen-en-knaagdieren/cavia/143821/cavia"
- },
- {
-  "category": "konijnen-en-knaagdieren",
-  "id": 143659,
-  "type": "konijn",
-  "name": "Capucine",
-  "breed": "-",
-  "sex": "V",
-  "age": "2 jaar en 7 maand",
-  "summary": "",
-  "shelter": "VZW Opvang Knaagje",
-  "location": "OUD-TURNHOUT",
-  "lat": 51.350614,
-  "lon": 4.982702,
-  "badge": "",
-  "image": "https://media.animalshelter.be/313128/vzw-opvang-knaagje-capucine-276790-main.jpg",
-  "url": "https://www.adopteereendier.be/konijnen-en-knaagdieren/konijn/143659/capucine"
  },
  {
   "category": "konijnen-en-knaagdieren",
@@ -5914,23 +5897,6 @@
   "badge": "Duo-adoptie",
   "image": "https://media.animalshelter.be/288229/de-ark-van-pollare-vzw-frans-263499-main.png",
   "url": "https://www.adopteereendier.be/konijnen-en-knaagdieren/konijn/135784/frans"
- },
- {
-  "category": "konijnen-en-knaagdieren",
-  "id": 135778,
-  "type": "cavia",
-  "name": "Isidore",
-  "breed": "-",
-  "sex": "M",
-  "age": "2 jaar en 8 maand",
-  "summary": "",
-  "shelter": "VZW Opvang Knaagje",
-  "location": "OUD-TURNHOUT",
-  "lat": 51.350614,
-  "lon": 4.982702,
-  "badge": "",
-  "image": "https://media.animalshelter.be/293594/vzw-opvang-knaagje-isidore-201246-main.png",
-  "url": "https://www.adopteereendier.be/konijnen-en-knaagdieren/cavia/135778/isidore"
  },
  {
   "category": "konijnen-en-knaagdieren",

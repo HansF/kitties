@@ -1,6 +1,23 @@
 [
  {
   "category": "overigedieren",
+  "id": 145500,
+  "type": "volierevogels",
+  "name": "Archie",
+  "breed": "-",
+  "sex": "M",
+  "age": "3 jaar en 0 maand",
+  "summary": "Archie dubbele geelkop amazone, enkel geschikt voor in de volière. Deze amazone is 3 jaar oud..",
+  "shelter": "VZW Nally's Papegaaien Opvang",
+  "location": "OEDELEM",
+  "lat": 51.187679,
+  "lon": 3.292089,
+  "badge": "",
+  "image": "https://media.animalshelter.be/319990/vzw-nallys-papegaaien-opvang-archie-280105-main.jpg",
+  "url": "https://www.adopteereendier.be/overigedieren/volierevogels/145500/archie"
+ },
+ {
+  "category": "overigedieren",
   "id": 145429,
   "type": "reptielen",
   "name": "Koningpython Albino ((Python r...",

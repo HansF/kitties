@@ -6,8 +6,17 @@
   <atom:link href="https://hansf.github.io/kitties/data/feeds/konijnen-en-knaagdieren.xml" rel="self" type="application/rss+xml"/>
   <description>Newest rabbits &amp; rodents up for adoption on adopteereendier.be</description>
   <language>nl-BE</language>
-  <lastBuildDate>Sun, 27 Dec 2026 01:33:00 +0000</lastBuildDate>
+  <lastBuildDate>Sun, 27 Dec 2026 16:14:00 +0000</lastBuildDate>
   <ttl>60</ttl>
+  <item>
+   <title>Maggie (cavia · V · 0 jaar en 8 maand)</title>
+   <link>https://www.adopteereendier.be/konijnen-en-knaagdieren/cavia/145510/maggie</link>
+   <guid isPermaLink="false">adopteereendier-145510</guid>
+   <pubDate>Sun, 27 Dec 2026 16:14:00 +0000</pubDate>
+   <category>Rabbits &amp; rodents</category>
+   <description>&lt;p&gt;&lt;img src="https://media.animalshelter.be/308762/cavy-opvang-vzw-maggie-274978-main.jpg" alt="Maggie" style="max-width:100%"&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;cavia · V · 0 jaar en 8 maand&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Cavy Opvang VZW, Willebroek&lt;/p&gt;&lt;p&gt;Vanaf midden januari beschikbaar&lt;/p&gt;</description>
+   <enclosure url="https://media.animalshelter.be/308762/cavy-opvang-vzw-maggie-274978-main.jpg" length="0" type="image/jpeg"/>
+  </item>
   <item>
    <title>Barolo (konijn · M · 2 jaar en 1 maand)</title>
    <link>https://www.adopteereendier.be/konijnen-en-knaagdieren/konijn/145496/barolo</link>
@@ -448,15 +457,6 @@
    <category>Rabbits &amp; rodents</category>
    <description>&lt;p&gt;&lt;img src="https://media.animalshelter.be/318362/vzw-opvangcentrum-voor-vogels-en-wilde-dieren-beernem-muis-5-279398-main.jpg" alt="Muis 5" style="max-width:100%"&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;muis · M&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Vzw Opvangcentrum voor Vogels en Wilde Dieren Beernem, Beernem&lt;/p&gt;&lt;p&gt;;&lt;/p&gt;</description>
    <enclosure url="https://media.animalshelter.be/318362/vzw-opvangcentrum-voor-vogels-en-wilde-dieren-beernem-muis-5-279398-main.jpg" length="0" type="image/jpeg"/>
-  </item>
-  <item>
-   <title>Muis 4 (muis · M)</title>
-   <link>https://www.adopteereendier.be/konijnen-en-knaagdieren/muis/145031/muis-4</link>
-   <guid isPermaLink="false">adopteereendier-145031</guid>
-   <pubDate>Wed, 16 Dec 2026 12:32:00 +0000</pubDate>
-   <category>Rabbits &amp; rodents</category>
-   <description>&lt;p&gt;&lt;img src="https://media.animalshelter.be/318361/vzw-opvangcentrum-voor-vogels-en-wilde-dieren-beernem-muis-4-279397-main.jpg" alt="Muis 4" style="max-width:100%"&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;muis · M&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Vzw Opvangcentrum voor Vogels en Wilde Dieren Beernem, Beernem&lt;/p&gt;&lt;p&gt;.&lt;/p&gt;</description>
-   <enclosure url="https://media.animalshelter.be/318361/vzw-opvangcentrum-voor-vogels-en-wilde-dieren-beernem-muis-4-279397-main.jpg" length="0" type="image/jpeg"/>
   </item>
  </channel>
 </rss>

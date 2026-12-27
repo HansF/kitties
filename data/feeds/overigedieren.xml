@@ -6,8 +6,17 @@
   <atom:link href="https://hansf.github.io/kitties/data/feeds/overigedieren.xml" rel="self" type="application/rss+xml"/>
   <description>Newest birds, reptiles &amp; other animals up for adoption on adopteereendier.be</description>
   <language>nl-BE</language>
-  <lastBuildDate>Thu, 24 Dec 2026 23:30:00 +0000</lastBuildDate>
+  <lastBuildDate>Sun, 27 Dec 2026 16:14:00 +0000</lastBuildDate>
   <ttl>60</ttl>
+  <item>
+   <title>Archie (volierevogels · M · 3 jaar en 0 maand)</title>
+   <link>https://www.adopteereendier.be/overigedieren/volierevogels/145500/archie</link>
+   <guid isPermaLink="false">adopteereendier-145500</guid>
+   <pubDate>Sun, 27 Dec 2026 16:14:00 +0000</pubDate>
+   <category>Birds, reptiles &amp; other animals</category>
+   <description>&lt;p&gt;&lt;img src="https://media.animalshelter.be/319990/vzw-nallys-papegaaien-opvang-archie-280105-main.jpg" alt="Archie" style="max-width:100%"&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;volierevogels · M · 3 jaar en 0 maand&lt;/b&gt;&lt;/p&gt;&lt;p&gt;VZW Nally&amp;#x27;s Papegaaien Opvang, Oedelem&lt;/p&gt;&lt;p&gt;Archie dubbele geelkop amazone, enkel geschikt voor in de volière. Deze amazone is 3 jaar oud..&lt;/p&gt;</description>
+   <enclosure url="https://media.animalshelter.be/319990/vzw-nallys-papegaaien-opvang-archie-280105-main.jpg" length="0" type="image/jpeg"/>
+  </item>
   <item>
    <title>Koningpython Albino ((Python r... (reptielen · V · 6 jaar en 11 maand)</title>
    <link>https://www.adopteereendier.be/overigedieren/reptielen/145429/koningpython-albino-python-regius</link>
@@ -448,15 +457,6 @@
    <category>Birds, reptiles &amp; other animals</category>
    <description>&lt;p&gt;&lt;img src="https://media.animalshelter.be/147623/zorgboerderij-huppeldepup-mango-172410-main.jpg" alt="Mango" style="max-width:100%"&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;volierevogels · V&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Zorgboerderij Huppeldepup, Humbeek&lt;/p&gt;&lt;p&gt;grasparkiet, zit met tientalle soortgenoten in een grote volière&lt;/p&gt;</description>
    <enclosure url="https://media.animalshelter.be/147623/zorgboerderij-huppeldepup-mango-172410-main.jpg" length="0" type="image/jpeg"/>
-  </item>
-  <item>
-   <title>Nena (volierevogels · V)</title>
-   <link>https://www.adopteereendier.be/overigedieren/volierevogels/139574/nena</link>
-   <guid isPermaLink="false">adopteereendier-139574</guid>
-   <pubDate>Fri, 20 Nov 2026 11:31:00 +0000</pubDate>
-   <category>Birds, reptiles &amp; other animals</category>
-   <description>&lt;p&gt;&lt;img src="https://media.animalshelter.be/173167/zorgboerderij-huppeldepup-nena-172407-main.jpg" alt="Nena" style="max-width:100%"&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;volierevogels · V&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Zorgboerderij Huppeldepup, Humbeek&lt;/p&gt;</description>
-   <enclosure url="https://media.animalshelter.be/173167/zorgboerderij-huppeldepup-nena-172407-main.jpg" length="0" type="image/jpeg"/>
   </item>
  </channel>
 </rss>

@@ -1,6 +1,23 @@
 [
  {
   "category": "weidedieren",
+  "id": 145514,
+  "type": "pluimvee",
+  "name": "Robbedoes",
+  "breed": "-",
+  "sex": "M",
+  "age": "0 jaar en 7 maand",
+  "summary": "Robbedoes is een jonge witte Leghorn-haan, geboren in mei 2026. Hij heeft een zeer zachtaardig karakter en zoekt een warme thuis. Hij kan samen vertrekken...",
+  "shelter": "Feathery Forest vzw",
+  "location": "RONSE",
+  "lat": 50.749705,
+  "lon": 3.607581,
+  "badge": "",
+  "image": "https://media.animalshelter.be/320006/feathery-forest-vzw-robbedoes-280117-main.jpg",
+  "url": "https://www.adopteereendier.be/weidedieren/pluimvee/145514/robbedoes"
+ },
+ {
+  "category": "weidedieren",
   "id": 145191,
   "type": "pluimvee",
   "name": "Ganzen",
@@ -712,23 +729,6 @@
   "badge": "",
   "image": "https://media.animalshelter.be/309803/de-zorghoeve-vzw-haan-9-238325-main.jpg",
   "url": "https://www.adopteereendier.be/weidedieren/pluimvee/142354/haan-9"
- },
- {
-  "category": "weidedieren",
-  "id": 142353,
-  "type": "pluimvee",
-  "name": "Haan 8",
-  "breed": "-",
-  "sex": "M",
-  "age": "",
-  "summary": "",
-  "shelter": "VZW Dierenhart",
-  "location": "KORTENAKEN",
-  "lat": 50.89471,
-  "lon": 5.040647,
-  "badge": "",
-  "image": "https://media.animalshelter.be/309802/de-zorghoeve-vzw-haan-8-238324-main.jpg",
-  "url": "https://www.adopteereendier.be/weidedieren/pluimvee/142353/haan-8"
  },
  {
   "category": "weidedieren",

@@ -6,8 +6,17 @@
   <atom:link href="https://hansf.github.io/kitties/data/feeds/weidedieren.xml" rel="self" type="application/rss+xml"/>
   <description>Newest farm animals up for adoption on adopteereendier.be</description>
   <language>nl-BE</language>
-  <lastBuildDate>Sat, 19 Dec 2026 14:16:00 +0000</lastBuildDate>
+  <lastBuildDate>Sun, 27 Dec 2026 16:14:00 +0000</lastBuildDate>
   <ttl>60</ttl>
+  <item>
+   <title>Robbedoes (pluimvee · M · 0 jaar en 7 maand)</title>
+   <link>https://www.adopteereendier.be/weidedieren/pluimvee/145514/robbedoes</link>
+   <guid isPermaLink="false">adopteereendier-145514</guid>
+   <pubDate>Sun, 27 Dec 2026 16:14:00 +0000</pubDate>
+   <category>Farm animals</category>
+   <description>&lt;p&gt;&lt;img src="https://media.animalshelter.be/320006/feathery-forest-vzw-robbedoes-280117-main.jpg" alt="Robbedoes" style="max-width:100%"&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;pluimvee · M · 0 jaar en 7 maand&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Feathery Forest vzw, Ronse&lt;/p&gt;&lt;p&gt;Robbedoes is een jonge witte Leghorn-haan, geboren in mei 2026. Hij heeft een zeer zachtaardig karakter en zoekt een warme thuis. Hij kan samen vertrekken met enkele hennen indien gewenst.&lt;/p&gt;</description>
+   <enclosure url="https://media.animalshelter.be/320006/feathery-forest-vzw-robbedoes-280117-main.jpg" length="0" type="image/jpeg"/>
+  </item>
   <item>
    <title>Ganzen (pluimvee · M)</title>
    <link>https://www.adopteereendier.be/weidedieren/pluimvee/145191/ganzen</link>
@@ -385,15 +394,6 @@
    <category>Farm animals</category>
    <description>&lt;p&gt;&lt;img src="https://media.animalshelter.be/309803/de-zorghoeve-vzw-haan-9-238325-main.jpg" alt="Haan 9" style="max-width:100%"&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;pluimvee · M&lt;/b&gt;&lt;/p&gt;&lt;p&gt;VZW Dierenhart, Kortenaken&lt;/p&gt;</description>
    <enclosure url="https://media.animalshelter.be/309803/de-zorghoeve-vzw-haan-9-238325-main.jpg" length="0" type="image/jpeg"/>
-  </item>
-  <item>
-   <title>Haan 8 (pluimvee · M)</title>
-   <link>https://www.adopteereendier.be/weidedieren/pluimvee/142353/haan-8</link>
-   <guid isPermaLink="false">adopteereendier-142353</guid>
-   <pubDate>Fri, 20 Nov 2026 11:31:00 +0000</pubDate>
-   <category>Farm animals</category>
-   <description>&lt;p&gt;&lt;img src="https://media.animalshelter.be/309802/de-zorghoeve-vzw-haan-8-238324-main.jpg" alt="Haan 8" style="max-width:100%"&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;pluimvee · M&lt;/b&gt;&lt;/p&gt;&lt;p&gt;VZW Dierenhart, Kortenaken&lt;/p&gt;</description>
-   <enclosure url="https://media.animalshelter.be/309802/de-zorghoeve-vzw-haan-8-238324-main.jpg" length="0" type="image/jpeg"/>
   </item>
   <item>
    <title>CASPER (paard · M · 4 jaar en 6 maand)</title>
