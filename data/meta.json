@@ -1,18 +1,18 @@
 {
- "updated_at": "2026-12-27T01:33Z",
+ "updated_at": "2026-12-27T08:53Z",
  "source": "https://www.adopteereendier.be",
  "counts": {
-  "total": 2233,
-  "katten": 750,
+  "total": 2227,
+  "katten": 747,
   "honden": 398,
   "weidedieren": 330,
-  "konijnen-en-knaagdieren": 524,
+  "konijnen-en-knaagdieren": 521,
   "overigedieren": 231,
   "shelters": 169
  },
  "last_change": {
-  "added": 4,
-  "removed": 2
+  "added": 0,
+  "removed": 6
  },
  "files": {
   "animals": "https://hansf.github.io/kitties/data/animals.json",
