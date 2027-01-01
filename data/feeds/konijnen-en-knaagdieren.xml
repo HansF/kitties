@@ -6,8 +6,17 @@
   <atom:link href="https://hansf.github.io/kitties/data/feeds/konijnen-en-knaagdieren.xml" rel="self" type="application/rss+xml"/>
   <description>Newest rabbits &amp; rodents up for adoption on adopteereendier.be</description>
   <language>nl-BE</language>
-  <lastBuildDate>Wed, 30 Dec 2026 07:58:00 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 01 Jan 2027 17:29:00 +0000</lastBuildDate>
   <ttl>60</ttl>
+  <item>
+   <title>Shadow (konijn · M · 0 jaar en 9 maand)</title>
+   <link>https://www.adopteereendier.be/konijnen-en-knaagdieren/konijn/145738/shadow</link>
+   <guid isPermaLink="false">adopteereendier-145738</guid>
+   <pubDate>Fri, 01 Jan 2027 17:29:00 +0000</pubDate>
+   <category>Rabbits &amp; rodents</category>
+   <description>&lt;p&gt;&lt;img src="https://media.animalshelter.be/318478/animal-rescue-service-vzw-shadow-279446-main.jpg" alt="Shadow" style="max-width:100%"&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;konijn · M · 0 jaar en 9 maand&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Animal Rescue Service vzw, Sint-Truiden&lt;/p&gt;</description>
+   <enclosure url="https://media.animalshelter.be/318478/animal-rescue-service-vzw-shadow-279446-main.jpg" length="0" type="image/jpeg"/>
+  </item>
   <item>
    <title>Chica (chinchilla · V · 2 jaar en 0 maand)</title>
    <link>https://www.adopteereendier.be/konijnen-en-knaagdieren/chinchilla/145666/chica</link>
@@ -448,15 +457,6 @@
    <category>Rabbits &amp; rodents</category>
    <description>&lt;p&gt;&lt;img src="https://media.animalshelter.be/319649/vzw-duts-fiep-278065-main.jpg" alt="Fiep" style="max-width:100%"&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;cavia · V · 0 jaar en 1 maand&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Vzw Duts, Balen&lt;/p&gt;&lt;p&gt;Locatie: Balen&lt;/p&gt;&lt;p&gt;Info@vzwduts.be&lt;/p&gt;&lt;p&gt;www.vzwduts.be&lt;/p&gt;</description>
    <enclosure url="https://media.animalshelter.be/319649/vzw-duts-fiep-278065-main.jpg" length="0" type="image/jpeg"/>
-  </item>
-  <item>
-   <title>Ruby (cavia · V · 3 jaar en 8 maand)</title>
-   <link>https://www.adopteereendier.be/konijnen-en-knaagdieren/cavia/145406/ruby</link>
-   <guid isPermaLink="false">adopteereendier-145406</guid>
-   <pubDate>Thu, 24 Dec 2026 11:32:00 +0000</pubDate>
-   <category>Rabbits &amp; rodents</category>
-   <description>&lt;p&gt;&lt;img src="https://media.animalshelter.be/319671/vzw-duts-ruby-273271-main.jpg" alt="Ruby" style="max-width:100%"&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;cavia · V · 3 jaar en 8 maand&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Vzw Duts, Balen&lt;/p&gt;&lt;p&gt;Locatie: Balen&lt;/p&gt;&lt;p&gt;Info@vzwduts.be&lt;/p&gt;&lt;p&gt;www.vzwduts.be&lt;/p&gt;</description>
-   <enclosure url="https://media.animalshelter.be/319671/vzw-duts-ruby-273271-main.jpg" length="0" type="image/jpeg"/>
   </item>
  </channel>
 </rss>

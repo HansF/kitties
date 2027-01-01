@@ -1,6 +1,23 @@
 [
  {
   "category": "konijnen-en-knaagdieren",
+  "id": 145738,
+  "type": "konijn",
+  "name": "Shadow",
+  "breed": "-",
+  "sex": "M",
+  "age": "0 jaar en 9 maand",
+  "summary": "",
+  "shelter": "Animal Rescue Service vzw",
+  "location": "SINT-TRUIDEN",
+  "lat": 50.810327,
+  "lon": 5.202978,
+  "badge": "",
+  "image": "https://media.animalshelter.be/318478/animal-rescue-service-vzw-shadow-279446-main.jpg",
+  "url": "https://www.adopteereendier.be/konijnen-en-knaagdieren/konijn/145738/shadow"
+ },
+ {
+  "category": "konijnen-en-knaagdieren",
   "id": 145666,
   "type": "chinchilla",
   "name": "Chica",
