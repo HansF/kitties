@@ -613,23 +613,6 @@
  },
  {
   "category": "konijnen-en-knaagdieren",
-  "id": 145546,
-  "type": "cavia",
-  "name": "Anna",
-  "breed": "-",
-  "sex": "V",
-  "age": "0 jaar en 5 maand",
-  "summary": "Anna zoekt een vriendje",
-  "shelter": "Cavy Opvang VZW",
-  "location": "WILLEBROEK",
-  "lat": 51.057039,
-  "lon": 4.364587,
-  "badge": "",
-  "image": "https://media.animalshelter.be/320125/cavy-opvang-vzw-anna-280163-main.jpg",
-  "url": "https://www.adopteereendier.be/konijnen-en-knaagdieren/cavia/145546/anna"
- },
- {
-  "category": "konijnen-en-knaagdieren",
   "id": 145545,
   "type": "cavia",
   "name": "Koetje",
@@ -658,7 +641,7 @@
   "location": "WILLEBROEK",
   "lat": 51.057039,
   "lon": 4.364587,
-  "badge": "",
+  "badge": "Duo-adoptie",
   "image": "https://media.animalshelter.be/308762/cavy-opvang-vzw-maggie-274978-main.jpg",
   "url": "https://www.adopteereendier.be/konijnen-en-knaagdieren/cavia/145510/maggie"
  },
@@ -972,7 +955,7 @@
   "category": "konijnen-en-knaagdieren",
   "id": 145343,
   "type": "rat",
-  "name": "Sweet potato 10/2026",
+  "name": "Sweet potato 10/2026 IN OPTIE",
   "breed": "-",
   "sex": "V",
   "age": "0 jaar en 2 maand",
@@ -983,13 +966,13 @@
   "lon": 5.183281,
   "badge": "",
   "image": "https://media.animalshelter.be/311947/rattenopvang-ratopia-vzw-sweet-potato-102026-276284-main.jpg",
-  "url": "https://www.adopteereendier.be/konijnen-en-knaagdieren/rat/145343/sweet-potato-102026"
+  "url": "https://www.adopteereendier.be/konijnen-en-knaagdieren/rat/145343/sweet-potato-102026-in-optie"
  },
  {
   "category": "konijnen-en-knaagdieren",
   "id": 145342,
   "type": "rat",
-  "name": "Yam 10/2026",
+  "name": "Yam 10/2026 IN OPTIE",
   "breed": "-",
   "sex": "V",
   "age": "0 jaar en 2 maand",
@@ -1000,13 +983,13 @@
   "lon": 5.183281,
   "badge": "",
   "image": "https://media.animalshelter.be/311937/rattenopvang-ratopia-vzw-yam-102026-276279-main.jpg",
-  "url": "https://www.adopteereendier.be/konijnen-en-knaagdieren/rat/145342/yam-102026"
+  "url": "https://www.adopteereendier.be/konijnen-en-knaagdieren/rat/145342/yam-102026-in-optie"
  },
  {
   "category": "konijnen-en-knaagdieren",
   "id": 145341,
   "type": "rat",
-  "name": "Shallot 10/2026",
+  "name": "Shallot 10/2026 IN OPTIE",
   "breed": "-",
   "sex": "V",
   "age": "0 jaar en 2 maand",
@@ -1017,7 +1000,7 @@
   "lon": 5.183281,
   "badge": "",
   "image": "https://media.animalshelter.be/311935/rattenopvang-ratopia-vzw-shallot-102026-276278-main.jpg",
-  "url": "https://www.adopteereendier.be/konijnen-en-knaagdieren/rat/145341/shallot-102026"
+  "url": "https://www.adopteereendier.be/konijnen-en-knaagdieren/rat/145341/shallot-102026-in-optie"
  },
  {
   "category": "konijnen-en-knaagdieren",
@@ -1118,7 +1101,7 @@
   "lat": 51.115895,
   "lon": 3.294732,
   "badge": "",
-  "image": "https://media.animalshelter.be/319099/vzw-opvangcentrum-voor-vogels-en-wilde-dieren-beernem-mannetjes-konijn-6-277873-main.jpg",
+  "image": "https://media.animalshelter.be/320843/vzw-opvangcentrum-voor-vogels-en-wilde-dieren-beernem-mannetjes-konijn-6-277873-main.jpg",
   "url": "https://www.adopteereendier.be/konijnen-en-knaagdieren/konijn/145234/mannetjes-konijn-6"
  },
  {
@@ -1135,25 +1118,8 @@
   "lat": 51.115895,
   "lon": 3.294732,
   "badge": "",
-  "image": "https://media.animalshelter.be/319096/vzw-opvangcentrum-voor-vogels-en-wilde-dieren-beernem-mannetjes-konijn-5-277872-main.jpg",
+  "image": "https://media.animalshelter.be/320845/vzw-opvangcentrum-voor-vogels-en-wilde-dieren-beernem-mannetjes-konijn-5-277872-main.jpg",
   "url": "https://www.adopteereendier.be/konijnen-en-knaagdieren/konijn/145233/mannetjes-konijn-5"
- },
- {
-  "category": "konijnen-en-knaagdieren",
-  "id": 145232,
-  "type": "konijn",
-  "name": "Mannetjes konijn 3",
-  "breed": "-",
-  "sex": "M",
-  "age": "",
-  "summary": "",
-  "shelter": "Vzw Opvangcentrum voor Vogels en Wilde Dieren Beernem",
-  "location": "BEERNEM",
-  "lat": 51.115895,
-  "lon": 3.294732,
-  "badge": "",
-  "image": "https://media.animalshelter.be/319091/vzw-opvangcentrum-voor-vogels-en-wilde-dieren-beernem-mannetjes-konijnen-277871-main.jpg",
-  "url": "https://www.adopteereendier.be/konijnen-en-knaagdieren/konijn/145232/mannetjes-konijn-3"
  },
  {
   "category": "konijnen-en-knaagdieren",
@@ -1324,23 +1290,6 @@
   "badge": "",
   "image": "https://media.animalshelter.be/318439/animal-rescue-service-vzw-pippa-279403-main.jpg",
   "url": "https://www.adopteereendier.be/konijnen-en-knaagdieren/konijn/145046/pippa"
- },
- {
-  "category": "konijnen-en-knaagdieren",
-  "id": 145033,
-  "type": "rat",
-  "name": "Grijze Rat (vanvoor op foto)",
-  "breed": "-",
-  "sex": "M",
-  "age": "",
-  "summary": ".",
-  "shelter": "Vzw Opvangcentrum voor Vogels en Wilde Dieren Beernem",
-  "location": "BEERNEM",
-  "lat": 51.115895,
-  "lon": 3.294732,
-  "badge": "",
-  "image": "https://media.animalshelter.be/318374/vzw-opvangcentrum-voor-vogels-en-wilde-dieren-beernem-grijze-rat-vanvoor-op-foto-279399-main.jpg",
-  "url": "https://www.adopteereendier.be/konijnen-en-knaagdieren/rat/145033/grijze-rat-vanvoor-op-foto"
  },
  {
   "category": "konijnen-en-knaagdieren",
@@ -1967,7 +1916,7 @@
   "location": "WILLEBROEK",
   "lat": 51.057039,
   "lon": 4.364587,
-  "badge": "",
+  "badge": "Duo-adoptie",
   "image": "https://media.animalshelter.be/312608/cavy-opvang-vzw-esmee-275789-main.jpg",
   "url": "https://www.adopteereendier.be/konijnen-en-knaagdieren/cavia/144390/esmee"
  },
@@ -2325,7 +2274,7 @@
   "lat": 51.115895,
   "lon": 3.294732,
   "badge": "",
-  "image": "https://media.animalshelter.be/315017/vzw-opvangcentrum-voor-vogels-en-wilde-dieren-beernem-vrouwtje-5-277865-main.jpg",
+  "image": "https://media.animalshelter.be/320846/vzw-opvangcentrum-voor-vogels-en-wilde-dieren-beernem-vrouwtje-5-277865-main.jpg",
   "url": "https://www.adopteereendier.be/konijnen-en-knaagdieren/konijn/143977/vrouwtje-5"
  },
  {
@@ -2519,7 +2468,7 @@
   "category": "konijnen-en-knaagdieren",
   "id": 143060,
   "type": "rat",
-  "name": "Pineapple 12/10/2026",
+  "name": "Pineapple 12/10/2026 IN OPTIE",
   "breed": "-",
   "sex": "V",
   "age": "0 jaar en 2 maand",
@@ -2530,13 +2479,13 @@
   "lon": 5.183281,
   "badge": "",
   "image": "https://media.animalshelter.be/312034/rattenopvang-ratopia-vzw-rittten-25-102026-276310-main.jpg",
-  "url": "https://www.adopteereendier.be/konijnen-en-knaagdieren/rat/143060/pineapple-12102026"
+  "url": "https://www.adopteereendier.be/konijnen-en-knaagdieren/rat/143060/pineapple-12102026-in-optie"
  },
  {
   "category": "konijnen-en-knaagdieren",
   "id": 143051,
   "type": "rat",
-  "name": "Clementine 12/10/2026",
+  "name": "Clementine 12/10/2026 IN OPTIE",
   "breed": "-",
   "sex": "V",
   "age": "0 jaar en 2 maand",
@@ -2547,58 +2496,7 @@
   "lon": 5.183281,
   "badge": "",
   "image": "https://media.animalshelter.be/312007/rattenopvang-ratopia-vzw-rittten-16-102026-276301-main.jpg",
-  "url": "https://www.adopteereendier.be/konijnen-en-knaagdieren/rat/143051/clementine-12102026"
- },
- {
-  "category": "konijnen-en-knaagdieren",
-  "id": 143013,
-  "type": "rat",
-  "name": "Zucchini 10/2026",
-  "breed": "-",
-  "sex": "M",
-  "age": "0 jaar en 2 maand",
-  "summary": "Verblijfplaats: Deerlijk. Achtergrond: Op woensdag 11 november kwamen er 58 ratjes binnen in de opvang. Ze werden gefokt voor een labo, maar waren \"teveel\". Het...",
-  "shelter": "Rattenopvang Ratopia vzw",
-  "location": "LUMMEN",
-  "lat": 50.995302,
-  "lon": 5.183281,
-  "badge": "",
-  "image": "https://media.animalshelter.be/311917/rattenopvang-ratopia-vzw-zucchini-102026-276258-main.jpg",
-  "url": "https://www.adopteereendier.be/konijnen-en-knaagdieren/rat/143013/zucchini-102026"
- },
- {
-  "category": "konijnen-en-knaagdieren",
-  "id": 143011,
-  "type": "rat",
-  "name": "Sprout 10/2026",
-  "breed": "-",
-  "sex": "M",
-  "age": "0 jaar en 2 maand",
-  "summary": "Verblijfplaats: Deerlijk. Achtergrond: Op woensdag 11 november kwamen er 58 ratjes binnen in de opvang. Ze werden gefokt voor een labo, maar waren \"teveel\". Het...",
-  "shelter": "Rattenopvang Ratopia vzw",
-  "location": "LUMMEN",
-  "lat": 50.995302,
-  "lon": 5.183281,
-  "badge": "",
-  "image": "https://media.animalshelter.be/311899/rattenopvang-ratopia-vzw-sprout-102026-276268-main.jpg",
-  "url": "https://www.adopteereendier.be/konijnen-en-knaagdieren/rat/143011/sprout-102026"
- },
- {
-  "category": "konijnen-en-knaagdieren",
-  "id": 143006,
-  "type": "rat",
-  "name": "Turnip 10/2026",
-  "breed": "-",
-  "sex": "M",
-  "age": "0 jaar en 2 maand",
-  "summary": "Verblijfplaats: Deerlijk. Achtergrond: Op woensdag 11 november kwamen er 58 ratjes binnen in de opvang. Ze werden gefokt voor een labo, maar waren \"teveel\". Het...",
-  "shelter": "Rattenopvang Ratopia vzw",
-  "location": "LUMMEN",
-  "lat": 50.995302,
-  "lon": 5.183281,
-  "badge": "",
-  "image": "https://media.animalshelter.be/311907/rattenopvang-ratopia-vzw-turnip-102026-276263-main.jpg",
-  "url": "https://www.adopteereendier.be/konijnen-en-knaagdieren/rat/143006/turnip-102026"
+  "url": "https://www.adopteereendier.be/konijnen-en-knaagdieren/rat/143051/clementine-12102026-in-optie"
  },
  {
   "category": "konijnen-en-knaagdieren",
@@ -6274,23 +6172,6 @@
  },
  {
   "category": "konijnen-en-knaagdieren",
-  "id": 135066,
-  "type": "hamster",
-  "name": "Hikari",
-  "breed": "-",
-  "sex": "V",
-  "age": "0 jaar en 8 maand",
-  "summary": "Locatie: Balen www.vzwduts.be Info@vzwduts.be",
-  "shelter": "Vzw Duts",
-  "location": "BALEN",
-  "lat": 51.158605,
-  "lon": 5.182956,
-  "badge": "",
-  "image": "https://media.animalshelter.be/285991/vzw-duts-hikari-261528-main.jpg",
-  "url": "https://www.adopteereendier.be/konijnen-en-knaagdieren/hamster/135066/hikari"
- },
- {
-  "category": "konijnen-en-knaagdieren",
   "id": 134995,
   "type": "chinchilla",
   "name": "Silver",
@@ -7852,23 +7733,6 @@
   "badge": "",
   "image": "https://media.animalshelter.be/254904/vzw-duts-lex-233356-main.jpg",
   "url": "https://www.adopteereendier.be/konijnen-en-knaagdieren/cavia/126381/lex"
- },
- {
-  "category": "konijnen-en-knaagdieren",
-  "id": 126378,
-  "type": "cavia",
-  "name": "Jurre",
-  "breed": "-",
-  "sex": "M",
-  "age": "1 jaar en 5 maand",
-  "summary": "Locatie: Balen www.vzwduts.be info@vzwduts.be",
-  "shelter": "Vzw Duts",
-  "location": "BALEN",
-  "lat": 51.158605,
-  "lon": 5.182956,
-  "badge": "",
-  "image": "https://media.animalshelter.be/254902/vzw-duts-jurre-233402-main.jpg",
-  "url": "https://www.adopteereendier.be/konijnen-en-knaagdieren/cavia/126378/jurre"
  },
  {
   "category": "konijnen-en-knaagdieren",
